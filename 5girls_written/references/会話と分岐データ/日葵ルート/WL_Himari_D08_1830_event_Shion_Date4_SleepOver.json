@@ -1,0 +1,406 @@
+{
+  "nextNodeIdOnEnd": "WL_Himari_D09_0800_event_Master_CollectNote",
+  "sections": [
+    {
+      "tag": "start",
+      "backGroundId": "16",
+      "setTime": "18:30",
+      "lines": [
+        { "speaker": "", "text": "水無瀬さんに連れられてたどり着いたのは、駅から少し離れた住宅街にある、古いが手入れの行き届いたアパートだった。" },
+        { "speaker": "", "text": "表札はなく、郵便受けにはテープが貼られている。まるで、そこに誰も住んでいないかのように偽装されていた。" },
+        { "speaker": "水無瀬紫苑", "text": "……どうぞ。汚い部屋だけれど。", "appear": "E","characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "player", "text": "お邪魔します。" },
+        { "speaker": "", "text": "通された部屋は、驚くほど殺風景だった。" },
+        { "speaker": "", "text": "生活に必要な最低限の家具だけがあり、個人的な趣味の品や、生活感を漂わせるものが極端に少ない。" },
+        { "speaker": "", "text": "まるで、いつでも荷物をまとめて逃げ出せるようにしているかのような、仮初めの生活空間。" },
+        { "speaker": "水無瀬紫苑", "text": "適当に座っていて。今、お茶を淹れるわね。", "characterImages": [{ "character": "E", "imageId": 3 }] },
+        { "speaker": "", "text": "水無瀬さんはキッチンへ向かう。俺は古びたソファに腰を下ろした。" },
+        { "speaker": "", "text": "静かだ。外の喧騒が嘘のように、この部屋だけ時間が止まっている気がする。" },
+        { "speaker": "player", "text": "きれいな部屋ですね。でも、少し物が少ないような……。" },
+        { "speaker": "水無瀬紫苑", "text": "ええ。根を下ろすことが、まだ怖いのよ。", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "水無瀬紫苑", "text": "それに……ここはマスターの持ち物件なの。家具も最初から備え付けで。", "characterImages": [{ "character": "E", "imageId": 1 }] },
+        { "speaker": "player", "text": "マスターの？" },
+        { "speaker": "水無瀬紫苑", "text": "そう。このアパートの大家さんは、あのマスターなのよ。", "characterImages": [{ "character": "E", "imageId": 3 }] },
+        { "speaker": "水無瀬紫苑", "text": "1階の部屋にマスターが住んでいて、2階のこの部屋を私に貸してくれているの。「ここなら私が一番早く駆けつけられるから」って。", "characterImages": [{ "character": "E", "imageId": 9 }] }
+      ],
+      "choices": [
+        { "text": "マスターは、ただの店長じゃないんですね。", "next": "c1_master" },
+        { "text": "すごく過保護ですね。", "next": "c1_overprotective" },
+        { "text": "親子みたいですね。", "next": "c1_family" }
+      ]
+    },
+    {
+      "tag": "c1_master",
+      "lines": [
+        { "speaker": "player", "text": "マスターは、ただの店長じゃないんですね。" },
+        { "speaker": "水無瀬紫苑", "text": "……ええ、そうね。", "characterImages": [{ "character": "E", "imageId": 7 }], "nextTag": "merge_1" }
+      ]
+    },
+    {
+      "tag": "c1_overprotective",
+      "lines": [
+        { "speaker": "player", "text": "すごく過保護ですね。" },
+        { "speaker": "水無瀬紫苑", "text": "そうね。でも、私にはそれくらいが必要だったの。", "characterImages": [{ "character": "E", "imageId": 5 }], "nextTag": "merge_1" }
+      ]
+    },
+    {
+      "tag": "c1_family",
+      "lines": [
+        { "speaker": "player", "text": "親子みたいですね。" },
+        { "speaker": "水無瀬紫苑", "text": "命の恩人よ。親よりも、ずっと頼りになる。", "characterImages": [{ "character": "E", "imageId": 3 }], "nextTag": "merge_1" }
+      ]
+    },
+    {
+      "tag": "merge_1",
+      "lines": [
+        { "speaker": "", "text": "水無瀬さんが湯気の立つマグカップを置いて、俺の隣に座った。" },
+        { "speaker": "水無瀬紫苑", "text": "はい、どうぞ。", "characterImages": [{ "character": "E", "imageId": 3 }] },
+        { "speaker": "player", "text": "ありがとうございます。" },
+        { "speaker": "水無瀬紫苑", "text": "……ため息ばかりね、{player}君。", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "player", "text": "え？" },
+        { "speaker": "水無瀬紫苑", "text": "隠しても駄目よ。", "characterImages": [{ "character": "E", "imageId": 5 }] }
+      ],
+      "choices": [
+        { "text": "……今日、友達を一人傷つけてしまったんです。", "next": "c2_friend" },
+        { "text": "自分の無力さが嫌になります。", "next": "c2_powerless" },
+        { "text": "なんでもないです。", "isLie": true, "next": "c2_nothing" }
+      ]
+    },
+    {
+      "tag": "c2_friend",
+      "lines": [
+        { "speaker": "player", "text": "……今日、友達を一人傷つけてしまったんです。" },
+        { "speaker": "水無瀬紫苑", "text": "そう。……それは、とても辛いことね。", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "水無瀬紫苑", "text": "傷つけた方も、傷ついたのと同じくらい痛むものだから。", "characterImages": [{ "character": "E", "imageId": 13 }], "nextTag": "merge_2" }
+      ]
+    },
+    {
+      "tag": "c2_powerless",
+      "lines": [
+        { "speaker": "player", "text": "自分の無力さが嫌になります。" },
+        { "speaker": "水無瀬紫苑", "text": "無力、か。", "characterImages": [{ "character": "E", "imageId": 7 }] },
+        { "speaker": "水無瀬紫苑", "text": "でも、あなたはここにいてくれるわ。私にとっては、それだけで十分「力」よ。", "characterImages": [{ "character": "E", "imageId": 3 }], "nextTag": "merge_2" }
+      ]
+    },
+    {
+      "tag": "c2_nothing",
+      "lines": [
+        { "speaker": "player", "text": "なんでもないです。" },
+        { "speaker": "水無瀬紫苑", "text": "強がりね。でも、そんなところも嫌いじゃないわ。", "characterImages": [{ "character": "E", "imageId": 0 }], "nextTag": "merge_2" }
+      ]
+    },
+    {
+      "tag": "merge_2",
+      "lines": [
+        { "speaker": "水無瀬紫苑", "text": "……私もね、怖いの。", "characterImages": [{ "character": "E", "imageId": 13 }] },
+        { "speaker": "", "text": "水無瀬さんは両手でマグカップを包み込み、震えを止めるように強く握りしめた。" },
+        { "speaker": "水無瀬紫苑", "text": "マスターがあんな風に出ていくなんて……今まで一度もなかったから。", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "player", "text": "マスター、一体何者なんですか？" },
+        { "speaker": "水無瀬紫苑", "text": "……{player}君には、話しておいたほうがいいかもしれないわね。ここまで巻き込んでしまったのだから。", "characterImages": [{ "character": "E", "imageId": 7 }] },
+        { "speaker": "", "text": "水無瀬さんは一口お茶を飲み、意を決したように俺を見た。" },
+        { "speaker": "水無瀬紫苑", "text": "マスターはね……元刑事なの。", "characterImages": [{ "character": "E", "imageId": 1 }] },
+        { "speaker": "player", "text": "刑事！？" },
+        { "speaker": "水無瀬紫苑", "text": "ええ。それも、組織犯罪とかを取り締まる、怖い部署の刑事さんだったんですって。", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "水無瀬紫苑", "text": "でも、捜査は上層部の圧力で中止させられた。それに反発して、彼は警察を辞めたの。", "characterImages": [{ "character": "E", "imageId": 13 }] },
+        { "speaker": "水無瀬紫苑", "text": "それでも彼は、個人でその組織を追い続けていたわ。そして……その組織の幹部だった男から逃げていた私を、見つけてくれた。", "characterImages": [{ "character": "E", "imageId": 1 }] },
+        { "speaker": "player", "text": "組織の幹部……？" },
+        { "speaker": "水無瀬紫苑", "text": "……私の夫よ。", "characterImages": [{ "character": "E", "imageId": 13 }] },
+        { "speaker": "", "text": "水無瀬さんの声が微かに震えた。" },
+        { "speaker": "水無瀬紫苑", "text": "表向きは実業家。でも裏では、人の弱みに付け込んで支配する、冷酷な男。", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "水無瀬紫苑", "text": "私は彼に飼われていたの。名前を奪われ、自由を奪われ、ただ綺麗に着飾って彼の横に立つだけの人形として。", "characterImages": [{ "character": "E", "imageId": 13 }] },
+        { "speaker": "水無瀬紫苑", "text": "マスターは、そんな私を匿って、この部屋を用意してくれた。ここは、彼が警察時代に使っていた隠れ家なの。", "characterImages": [{ "character": "E", "imageId": 5 }] }
+      ],
+      "choices": [
+        { "text": "そんな事情があったんですね……。", "next": "c3_situation" },
+        { "text": "警察に行けば守ってもらえるんじゃ？", "next": "c3_police" },
+        { "text": "水無瀬さんは、何も悪くないですよ。", "next": "c3_notbad" }
+      ]
+    },
+    {
+      "tag": "c3_situation",
+      "lines": [
+        { "speaker": "player", "text": "そんな事情があったんですね……。", "nextTag": "merge_3" }
+      ]
+    },
+    {
+      "tag": "c3_police",
+      "lines": [
+        { "speaker": "player", "text": "警察に行けば守ってもらえるんじゃ？" },
+        { "speaker": "水無瀬紫苑", "text": "警察の中にも、あの人の息がかかった人間がいるの。だから、どこも信用できない。", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "水無瀬紫苑", "text": "信用できるのは、マスターとあなただけ。", "characterImages": [{ "character": "E", "imageId": 15 }], "nextTag": "merge_3" }
+      ]
+    },
+    {
+      "tag": "c3_notbad",
+      "lines": [
+        { "speaker": "player", "text": "水無瀬さんは、何も悪くないですよ。", "nextTag": "merge_3" }
+      ]
+    },
+    {
+      "tag": "merge_3",
+      "lines": [
+        { "speaker": "水無瀬紫苑", "text": "マスターが飛び出していった時の電話……「確保された」って言っていたわね。", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "水無瀬紫苑", "text": "きっと、組織に関わる誰かが警察に捕まったんだわ。それが引き金になって、あの人が動き出すかもしれない。", "characterImages": [{ "character": "E", "imageId": 7 }] },
+        { "speaker": "水無瀬紫苑", "text": "そう思ったら、怖くて……一人でいられなかった。", "characterImages": [{ "character": "E", "imageId": 13 }] },
+        { "speaker": "", "text": "マスターが元刑事であり、水無瀬さんが組織犯罪の重要証人、あるいは被害者として匿われている。" },
+        { "speaker": "", "text": "映画のような話だが、震える彼女の肩と、この殺風景な隠れ家が、それが紛れもない現実であることを突きつけていた。" },
+        { "speaker": "水無瀬紫苑", "text": "……ねえ、{player}君。見てもらいたいものがあるの。", "characterImages": [{ "character": "E", "imageId": 1 }] },
+        { "speaker": "", "text": "水無瀬さんは部屋の隅にあるクローゼットへと向かった。" },
+        { "speaker": "", "text": "開かれたクローゼットの中もやはり服は少なかったが、彼女はその奥から、黒い何かを取り出した。" },
+        { "speaker": "", "text": "それは、清楚な彼女には似つかわしくない、使い込まれた革のライダースジャケットだった。" },
+        { "speaker": "", "text": "無骨なジッパー、擦り切れた袖口。今の「水無瀬紫苑」のイメージとは対極にあるアイテムだ。" },
+        { "speaker": "player", "text": "これは……？" },
+        { "speaker": "水無瀬紫苑", "text": "私が家を出る時……唯一、あの家から持ち出したものよ。", "characterImages": [{ "character": "E", "imageId": 7 }] },
+        { "speaker": "水無瀬紫苑", "text": "笑っちゃうでしょう？ 着替えも、お金も持たずに、これだけを羽織って逃げ出したの。", "characterImages": [{ "character": "E", "imageId": 13 }] },
+        { "speaker": "水無瀬紫苑", "text": "これが、私だったから。", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "", "text": "彼女は愛おしそうに、けれどどこか悲しげにジャケットを撫でた。" },
+        { "speaker": "水無瀬紫苑", "text": "結婚する前の私……「月下志穂」はね、こういうのが好きな女だったの。", "characterImages": [{ "character": "E", "imageId": 7 }] },
+        { "speaker": "水無瀬紫苑", "text": "ロックが好きで、バイクの後ろに乗るのが好きで……言いたいことは何でも口にする、生意気な女だった。", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "水無瀬紫苑", "text": "でも、あの人はそれを許さなかった。", "characterImages": [{ "character": "E", "imageId": 13 }] },
+        { "speaker": "水無瀬紫苑", "text": "「品がない」「妻らしくない」「俺の顔に泥を塗る気か」って。", "characterImages": [{ "character": "E", "imageId": 15 }] },
+        { "speaker": "水無瀬紫苑", "text": "私の好きな服は全部捨てられて、私の好きな音楽は禁止されて……私の言葉も、感情も、全部矯正されたわ。", "characterImages": [{ "character": "E", "imageId": 13 }] }
+      ],
+      "choices": [
+        { "text": "ひどい……。それは洗脳じゃないですか。", "next": "c4_brainwash" },
+        { "text": "今の水無瀬さんも素敵ですが、昔の「志穂」さんも見てみたいです。", "next": "c4_shiho" },
+        { "text": "そのジャケット、すごくかっこいいです。", "next": "c4_cool" }
+      ]
+    },
+    {
+      "tag": "c4_brainwash",
+      "lines": [
+        { "speaker": "player", "text": "ひどい……。それは洗脳じゃないですか。" },
+        { "speaker": "水無瀬紫苑", "text": "ええ。暴力と、その後の優しさで、私は徐々に思考を奪われていった。", "characterImages": [{ "character": "E", "imageId": 15 }] },
+        { "speaker": "水無瀬紫苑", "text": "「私が悪いんだ」って、本気で信じ込んでいたのよ。", "characterImages": [{ "character": "E", "imageId": 13 }], "nextTag": "merge_4" }
+      ]
+    },
+    {
+      "tag": "c4_shiho",
+      "lines": [
+        { "speaker": "player", "text": "今の水無瀬さんも素敵ですが、昔の「志穂」さんも見てみたいです。" },
+        { "speaker": "水無瀬紫苑", "text": "……ふふ。今の私は、生き延びるための抜け殻よ。", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "水無瀬紫苑", "text": "でも、あなたになら……中身を見せてもいいのかもしれないわね。", "characterImages": [{ "character": "E", "imageId": 3 }], "nextTag": "merge_4" }
+      ]
+    },
+    {
+      "tag": "c4_cool",
+      "lines": [
+        { "speaker": "player", "text": "そのジャケット、すごくかっこいいです。" },
+        { "speaker": "水無瀬紫苑", "text": "ありがとう。……懐かしいわ。「かっこいい」なんて言われたの、何年ぶりかしら。", "characterImages": [{ "character": "E", "imageId": 3 }], "nextTag": "merge_4" }
+      ]
+    },
+    {
+      "tag": "merge_4",
+      "lines": [
+        { "speaker": "水無瀬紫苑", "text": "このジャケットを着ている時だけは、私は誰のものでもなかった。", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "水無瀬紫苑", "text": "だから、逃げる時も無意識にこれを選んだのね。", "characterImages": [{ "character": "E", "imageId": 3 }] },
+        { "speaker": "", "text": "彼女はジャケットを広げ、俺に見せようと持ち上げた。" },
+        { "speaker": "", "text": "その時だった。" },
+        { "speaker": "", "text": "", "se": "SE_Drop" },
+        { "speaker": "", "text": "ジャケットの内ポケットから、何かがぽとりと床に落ちた。" },
+        { "speaker": "", "text": "黒い革張りの、古びた手帳のようなものだ。" },
+        { "speaker": "player", "text": "あ、落ちましたよ。" },
+        { "speaker": "水無瀬紫苑", "text": "あら……？ 何かしら。ポケットに何か入っていたなんて、気づかなかったわ。", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "", "text": "俺は足元に落ちた手帳を拾い上げた。" },
+        { "speaker": "", "text": "掌に収まるサイズの、システム手帳だ。表紙には何も書かれていないが、使い込まれて角が擦り切れている。" },
+        { "speaker": "水無瀬紫苑", "text": "私の手帳じゃないわ。", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "水無瀬紫苑", "text": "逃げる時は必死だったから、中身なんて確認する余裕もなかったけれど……。", "characterImages": [{ "character": "E", "imageId": 7 }] },
+        { "speaker": "player", "text": "もしかして、旦那さんのものとか？" },
+        { "speaker": "水無瀬紫苑", "text": "まさか。あの人は極度の几帳面よ。こんなところに置き忘れるなんてありえないわ。", "characterImages": [{ "character": "E", "imageId": 13 }] },
+        { "speaker": "水無瀬紫苑", "text": "でも……なんだか、嫌な感じがする。", "characterImages": [{ "character": "E", "imageId": 13 }] }
+      ],
+      "choices": [
+        { "text": "中、見てみますか？", "next": "c5_look" },
+        { "text": "見ないほうがいい気がします。", "next": "c5_dont_look" }
+      ]
+    },
+    {
+      "tag": "c5_look",
+      "lines": [
+        { "speaker": "player", "text": "中、見てみますか？" },
+        { "speaker": "水無瀬紫苑", "text": "……ええ。お願い。私は怖くて、手が震えてしまいそうだから。", "characterImages": [{ "character": "E", "imageId": 5 }], "nextTag": "merge_5" }
+      ]
+    },
+    {
+      "tag": "c5_dont_look",
+      "lines": [
+        { "speaker": "player", "text": "見ないほうがいい気がします。" },
+        { "speaker": "水無瀬紫苑", "text": "そうね……。でも、もしこれが私の過去に関わるものなら……知っておきたいの。", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "水無瀬紫苑", "text": "{player}君、開けてみてくれる？", "characterImages": [{ "character": "E", "imageId": 7 }], "nextTag": "merge_5" }
+      ]
+    },
+    {
+      "tag": "merge_5",
+      "lines": [
+        { "speaker": "", "text": "俺は頷き、手帳の表紙をめくった。" },
+        { "speaker": "", "text": "中にはびっしりと細かい文字で、意味不明な文が羅列されていた。" },
+        { "speaker": "player", "text": "『4/10 M洗浄 ルートB確定』……『5/15 定例会 20:00 西麻布』……。" },
+        { "speaker": "player", "text": "『6/25 損金500 桃は腐敗につき廃棄。処理班へ手配』……？" },
+        { "speaker": "", "text": "これは、ただの日記じゃない。" },
+        { "speaker": "", "text": "素人目にも分かる。これは、裏社会の取引記録……あるいは、犯罪の証拠だ。" },
+        { "speaker": "水無瀬紫苑", "text": "……見せて。", "characterImages": [{ "character": "E", "imageId": 7 }] },
+        { "speaker": "", "text": "水無瀬さんが横から手帳を覗き込む。" },
+        { "speaker": "", "text": "その瞬間、彼女の顔から血の気が引くのが分かった。" },
+        { "speaker": "水無瀬紫苑", "text": "この文字の癖……間違いないわ。", "characterImages": [{ "character": "E", "imageId": 13 }] },
+        { "speaker": "水無瀬紫苑", "text": "あの人の字よ。", "characterImages": [{ "character": "E", "imageId": 11 }] }
+      ],
+      "choices": [
+        { "text": "旦那さんの？", "next": "c6_husband" },
+        { "text": "何が書いてあるか分かりますか？", "next": "c6_content" }
+      ]
+    },
+    {
+      "tag": "c6_husband",
+      "lines": [
+        { "speaker": "player", "text": "旦那さんの？" },
+        { "speaker": "水無瀬紫苑", "text": "ええ。あの人が、いつも胸ポケットに入れていた手帳……。", "characterImages": [{ "character": "E", "imageId": 11 }] },
+        { "speaker": "水無瀬紫苑", "text": "どうして……どうして私がこれを持っているの？", "characterImages": [{ "character": "E", "imageId": 13 }] },
+        { "speaker": "水無瀬紫苑", "text": "あの日、逃げ出す時に……無我夢中で掴んだジャケットの中に、たまたま入っていたということ……？", "characterImages": [{ "character": "E", "imageId": 13 }], "nextTag": "merge_6" }
+      ]
+    },
+    {
+      "tag": "c6_content",
+      "lines": [
+        { "speaker": "player", "text": "何が書いてあるか分かりますか？" },
+        { "speaker": "水無瀬紫苑", "text": "分からないわ。でも……ただならぬことが書いてある気配だけはする。", "characterImages": [{ "character": "E", "imageId": 13 }], "nextTag": "merge_6" }
+      ]
+    },
+    {
+      "tag": "merge_6",
+      "lines": [
+        { "speaker": "水無瀬紫苑", "text": "閉じて。お願い、{player}君。", "characterImages": [{ "character": "E", "imageId": 7 }] },
+        { "speaker": "水無瀬紫苑", "text": "それを見ていると……あの人の冷たい目が、じっとこちらを見ているような気がしてくるの。", "characterImages": [{ "character": "E", "imageId": 13 }] },
+        { "speaker": "水無瀬紫苑", "text": "見つかったら……殺されるわ。", "characterImages": [{ "character": "E", "imageId": 11 }] },
+        { "speaker": "", "text": "水無瀬さんは小刻みに震え出した。彼女にとって、この手帳はパンドラの箱だ。" },
+        { "speaker": "", "text": "俺も今すぐ閉じて、忘れてしまいたいと思った。" },
+        { "speaker": "", "text": "……だが。" },
+        { "speaker": "", "text": "もし、この手帳が奴の「弱点」だとしたら。" },
+        { "speaker": "", "text": "これは、彼女を救うための唯一の武器になるんじゃないか？" },
+        { "speaker": "player", "text": "水無瀬さん。ごめんなさい、少しだけ待ってください。" },
+        { "speaker": "水無瀬紫苑", "text": "え？ 何をするの？", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "player", "text": "これを、撮らせてください。" }
+      ],
+      "choices": [
+        { "text": "水無瀬さんを守る盾になるかもしれません。", "next": "merge_7" },
+        { "text": "内容を解読できれば、反撃できるかもしれない。", "next": "merge_7" },
+        { "text": "マスターに見せるためです。", "next": "merge_7" }
+      ]
+    },
+    {
+      "tag": "merge_7",
+      "lines": [
+        { "speaker": "player", "text": "何が書いてあるか、俺には分かりません。でも、もしこれを解読できる人がいれば……あるいは、マスターがこれを見れば、状況が変わるかもしれません。" },
+        { "speaker": "水無瀬紫苑", "text": "でも……！", "characterImages": [{ "character": "E", "imageId": 13 }] },
+        { "speaker": "player", "text": "原本を持ち歩くのは危険です。でも、写真なら……。" },
+        { "speaker": "", "text": "俺はポケットからスマホを取り出すと、手帳のページを捲り、カメラを向けた。" },
+        { "speaker": "", "text": "", "se": "SE_Shutter" },
+        { "speaker": "", "text": "", "se": "SE_Shutter" },
+        { "speaker": "", "text": "", "se": "SE_Shutter" },
+        { "speaker": "", "text": "日付、場所、金額、そして「桃」や「桜」といった隠語らしきものが書かれたページを、撮影していく。" },
+        { "speaker": "player", "text": "……よし。" },
+        { "speaker": "", "text": "撮影を終え、俺は静かに手帳を閉じた。" },
+        { "speaker": "player", "text": "終わりました。この手帳は……元の場所に、深く隠しておきましょう。誰にも見つからないように。" },
+        { "speaker": "水無瀬紫苑", "text": "{player}君。", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "水無瀬紫苑", "text": "怖くないの？ それは、あの人の……悪魔の契約書みたいなものよ。", "characterImages": [{ "character": "E", "imageId": 15 }] },
+        { "speaker": "player", "text": "怖いです。" },
+        { "speaker": "player", "text": "でも、あなたが震えているのをただ見ているほうが、もっと怖くて、辛いですから。" },
+        { "speaker": "", "text": "俺は手帳をジャケットの内ポケットの、さらに裏地が破れた隙間に押し込んだ。外から触っても分からない場所だ。" },
+        { "speaker": "", "text": "このデータが、いつか彼女を助ける鍵になると信じて。" },
+        { "speaker": "水無瀬紫苑", "text": "……ありがとう。", "characterImages": [{ "character": "E", "imageId": 1 }] },
+        { "speaker": "水無瀬紫苑", "text": "あなたがそうしてくれるなら……それはきっと、希望なのね。", "characterImages": [{ "character": "E", "imageId": 1 }] },
+        { "speaker": "", "text": "手帳を隠したことで、水無瀬さんの呼吸が少しだけ落ち着きを取り戻したようだったが、その瞳にはまだ不安が色濃く残っていた。" },
+        { "speaker": "水無瀬紫苑", "text": "今日はもう……休みましょう。何も考えたくないわ。", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "player", "text": "そうですね。いろいろありすぎました。" },
+        { "speaker": "player", "text": "俺はソファで寝ますから、水無瀬さんはベッドで……。" },
+        { "speaker": "水無瀬紫苑", "text": "だめ。", "characterImages": [{ "character": "E", "imageId": 13 }] },
+        { "speaker": "", "text": "水無瀬さんが、俺のシャツの裾を強く掴んだ。" },
+        { "speaker": "水無瀬紫苑", "text": "そばにいて。", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "水無瀬紫苑", "text": "ソファなんて遠いところじゃなくて……私のすぐ隣にいて。", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "水無瀬紫苑", "text": "目を閉じたら、暗闇から手が伸びてきて、足を掴まれるような……そんな気がして怖いの。", "characterImages": [{ "character": "E", "imageId": 13 }] }
+      ],
+      "choices": [
+        { "text": "わかりました。何もしませんから、安心してください。", "next": "c8_nothing" },
+        { "text": "同じベッドで寝るってことですか？", "next": "c8_samebed" },
+        { "text": "手を繋いでいましょうか。", "next": "c8_hand" }
+      ]
+    },
+    {
+      "tag": "c8_nothing",
+      "lines": [
+        { "speaker": "player", "text": "わかりました。何もしませんから、安心してください。" },
+        { "speaker": "水無瀬紫苑", "text": "ありがとう。信じてるわ、{player}君のこと。", "characterImages": [{ "character": "E", "imageId": 3 }], "nextTag": "merge_8" }
+      ]
+    },
+    {
+      "tag": "c8_samebed",
+      "lines": [
+        { "speaker": "player", "text": "同じベッドで寝るってことですか？" },
+        { "speaker": "水無瀬紫苑", "text": "……嫌、かしら？", "characterImages": [{ "character": "E", "imageId": 5 }] },
+        { "speaker": "水無瀬紫苑", "text": "こんな、おばさんの隣じゃ……落ち着かない？", "characterImages": [{ "character": "E", "imageId": 7 }] },
+        { "speaker": "player", "text": "そんなことないです！むしろ、俺が緊張して眠れないかも。" },
+        { "speaker": "水無瀬紫苑", "text": "ふふ、少しだけ、笑えたわ。ありがとう。", "characterImages": [{ "character": "E", "imageId": 3 }], "nextTag": "merge_8" }
+      ]
+    },
+    {
+      "tag": "c8_hand",
+      "lines": [
+        { "speaker": "player", "text": "手を繋いでいましょうか。" },
+        { "speaker": "水無瀬紫苑", "text": "ええ、お願い。あなたの温かさだけが、今の私の命綱だから。", "characterImages": [{ "character": "E", "imageId": 3 }], "nextTag": "merge_8" }
+      ]
+    },
+    {
+      "tag": "merge_8",
+      "backGroundId": "Black",
+      "setTime": "23:30",
+      "lines": [
+        { "speaker": "", "text": "薄暗い寝室。シングルベッドに二人、身を寄せ合うようにして横になる。" },
+        { "speaker": "", "text": "背中合わせではなく、水無瀬さんは俺の胸に顔を埋めるようにして体を丸めていた。" },
+        { "speaker": "水無瀬紫苑", "text": "ねえ、{player}君。", "characterImages": [{ "character": "E", "imageId": 17 }] },
+        { "speaker": "player", "text": "はい。" },
+        { "speaker": "水無瀬紫苑", "text": "私ね、昔バイクに乗っていた頃、風を切って走っている時だけは、自分が無敵になれた気がしていたの。", "characterImages": [{ "character": "E", "imageId": 17 }] },
+        { "speaker": "水無瀬紫苑", "text": "嫌なことも、怖いことも、全部置き去りにしてどこまでも行けるって。", "characterImages": [{ "character": "E", "imageId": 17 }] },
+        { "speaker": "水無瀬紫苑", "text": "でも、今はもうエンジンの掛け方も、忘れてしまったかもしれない。", "characterImages": [{ "character": "E", "imageId": 17 }] }
+      ],
+      "choices": [
+        { "text": "また思い出せますよ。そのジャケットが残ってるんだから。", "next": "c9_remind" },
+        { "text": "俺が代わりに運転します。どこへでも連れて行きますよ。", "next": "c9_drive" }
+      ]
+    },
+    {
+      "tag": "c9_remind",
+      "lines": [
+        { "speaker": "player", "text": "また思い出せますよ。そのジャケットが残ってるんだから。" },
+        { "speaker": "水無瀬紫苑", "text": "そうかしら……。", "characterImages": [{ "character": "E", "imageId": 17 }] },
+        { "speaker": "player", "text": "後ろに乗せてくださいよ。志穂さんの運転で。" },
+        { "speaker": "水無瀬紫苑", "text": "「志穂」さん、か。悪くない響きだわ。", "characterImages": [{ "character": "E", "imageId": 18 }], "nextTag": "merge_9" }
+      ]
+    },
+    {
+      "tag": "c9_drive",
+      "lines": [
+        { "speaker": "player", "text": "俺が代わりに運転します。どこへでも連れて行きますよ。" },
+        { "speaker": "水無瀬紫苑", "text": "頼もしいのね。でも、私のバイクは暴れ馬よ？乗りこなせるかしら。", "characterImages": [{ "character": "E", "imageId": 18 }] },
+        { "speaker": "player", "text": "善処します。" },
+        { "speaker": "水無瀬紫苑", "text": "うふふ。楽しみにしておくわ。", "characterImages": [{ "character": "E", "imageId": 18 }], "nextTag": "merge_9" }
+      ]
+    },
+    {
+      "tag": "merge_9",
+      "lines": [
+        { "speaker": "水無瀬紫苑", "text": "{player}君。", "characterImages": [{ "character": "E", "imageId": 17 }] },
+        { "speaker": "", "text": "水無瀬さんの手が、俺の手を探り当て、指を絡めてきた。氷のように冷たかった彼女の手が、少しずつ俺の熱を奪って温かくなっていく。" },
+        { "speaker": "水無瀬紫苑", "text": "明日、目が覚めても隣にいてくれる？", "characterImages": [{ "character": "E", "imageId": 18 }] },
+        { "speaker": "水無瀬紫苑", "text": "幻みたいに、消えてしまったりしない？", "characterImages": [{ "character": "E", "imageId": 18 }] },
+        { "speaker": "player", "text": "消えませんよ。朝起きたら、一番に「おはよう」って言います。" },
+        { "speaker": "水無瀬紫苑", "text": "約束よ。", "characterImages": [{ "character": "E", "imageId": 18 }] },
+        { "speaker": "", "text": "しばらくすると、彼女の呼吸が規則正しくなり始めた。" },
+        { "speaker": "player", "text": "おやすみなさい、志穂さん。" },
+        { "speaker": "", "text": "闇の中で、俺は重たい瞼を閉じた。" },
+        { "speaker": "", "text": "ポケットの中のスマホが、鉛のように重く感じられた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "", "text": "長い一日が終わろうとしていた。" , "isAdvanceDay" : true}
+//------ 私の担当範囲 END ------
+      ]
+    }
+  ]
+}

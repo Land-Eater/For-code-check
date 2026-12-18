@@ -1,0 +1,418 @@
+{
+//------ 私の担当範囲 BEGIN ------
+  "nextNodeIdOnEnd": "A1_WL_true_D08_1400_event_Shion_Date4_Job_Earl",
+//------ 私の担当範囲 END ------
+  "sections": [
+    {
+      "tag": "start",
+      "setTime": "12:00",
+      "heroineId": "C",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "4",
+//------ 私の担当範囲 END ------
+      "lines": [
+        { "speaker": "", "text": "日葵を残して、俺は急いで待ち合わせ場所へ向かった。" },
+        { "speaker": "", "text": "胸の奥に小さな棘が刺さったような罪悪感が残る。だが、今はらむねとの約束を果たすことが最優先だ。" },
+        { "speaker": "", "text": "約束の12時ちょうど。「エンジェル・シンドローム」の前に到着すると、日傘をさしたらむねが少し不安そうに時計を見ていた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "あ！ {player}くん！♥", "characterImages": [{"character": "C", "imageId": 2}], "appear": "C" },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "俺の姿を見つけると、彼女の表情が一気に明るくなる。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "よかったぁ……。来てくれたんですね！", "characterImages": [{"character": "C", "imageId": 9}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "ごめん、ちょっとギリギリになっちゃって。", "next": "reply_sorry" },
+        { "text": "約束したからな。他の用事は全部断ってきたよ。", "next": "reply_promise" }
+      ]
+    },
+    {
+      "tag": "reply_sorry",
+      "heroineId": "C",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "player", "text": "ごめん、ちょっとギリギリになっちゃって。" },
+        { "speaker": "桃井らむね", "text": "ううん！ 間に合ったからいいんです！", "characterImages": [{"character": "C", "imageId": 2}] },
+        { "speaker": "桃井らむね", "text": "{player}くんが約束守ってくれただけで、らむねは世界一幸せ者だもん♥", "characterImages": [{"character": "C", "imageId": 3}], "nextTag": "lets_go" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "reply_promise",
+      "heroineId": "C",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "player", "text": "約束したからな。他の用事は全部断ってきたよ。" },
+        { "speaker": "桃井らむね", "text": "……え？", "characterImages": [{"character": "C", "imageId": 4}] },
+        { "speaker": "桃井らむね", "text": "他の用事……あったんですか？", "characterImages": [{"character": "C", "imageId": 5}] },
+        { "speaker": "桃井らむね", "text": "それを、らむねのために、断ってくれたの……？", "characterImages": [{"character": "C", "imageId": 5}] },
+        { "speaker": "桃井らむね", "text": "はぁ……うれしい。{player}くんの中で、らむねが一番なんですね。", "characterImages": [{"character": "C", "imageId": 2}] },
+        { "speaker": "桃井らむね", "text": "そうでなくちゃ。らむねも{player}くんが一番だもん。", "characterImages": [{"character": "C", "imageId": 2}], "nextTag": "lets_go" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "lets_go",
+      "heroineId": "C",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "じゃあ、行きましょ！ 今日はラウンドツーでスポーツデートですよね！", "characterImages": [{"character": "C", "imageId": 9}] },
+        { "speaker": "桃井らむね", "text": "らむね、運動はあんまり得意じゃないけど……{player}くんにいいとこ見せられるように頑張ります！", "characterImages": [{"character": "C", "imageId": 5}] },
+        { "speaker": "桃井らむね", "text": "バドミントンとか、ローラースケートとか……あ、一緒にプリクラも撮りたいな♥", "characterImages": [{"character": "C", "imageId": 2}], "nextTag": "ura_dori" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "ura_dori",
+      "setTime": "12:15",
+      "forwardTimes": 15,
+      "heroineId": "C",
+      "lines": [
+        { "speaker": "", "text": "駅前の混雑を避け、少し裏道を通ってラウンドツーへ向かうことにした。" },
+        { "speaker": "", "text": "らむねは上機嫌で、俺の腕にぴったりとくっついて歩いている。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "えへへ、いい天気ですね。{player}くんと歩いてると、ただのアスファルトもレッドカーペットに見えてきちゃう♥", "characterImages": [{"character": "C", "imageId": 2}] },
+        { "speaker": "桃井らむね", "text": "……ん？", "characterImages": [{"character": "C", "imageId": 6}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "らむねが不意に足を止めた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "player", "text": "どうした？" },
+        { "speaker": "桃井らむね", "text": "{player}くん、聞こえませんか？ なんか……鳴いてる声。", "characterImages": [{"character": "C", "imageId": 1}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "耳を澄ますと、確かにゴミ集積所の陰から、か細い鳴き声が聞こえてくる。" },
+        { "speaker": "", "text": "近づいてみると、古びた段ボール箱の中に、泥だらけの毛玉のようなものがうずくまっていた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "あ……。", "characterImages": [{"character": "C", "imageId": 5}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "それは、手のひらに乗りそうなほど小さな子犬だった。" },
+        { "speaker": "", "text": "泥と油にまみれ、震えながら弱々しく鳴いている。首輪はない。捨てられたのか、野良なのか。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "player", "text": "ひどいな……こんなところに。" },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "らむねは無言でその場にしゃがみこんだ。その瞳が揺れ動いている。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "ひとりぼっち……だね。", "characterImages": [{"character": "C", "imageId": 6}] },
+        { "speaker": "桃井らむね", "text": "寒くて、痛くて、お腹すいて……誰も助けてくれないの？", "characterImages": [{"character": "C", "imageId": 7}] },
+        { "speaker": "桃井らむね", "text": "いらないって……捨てられたの？", "characterImages": [{"character": "C", "imageId": 8}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "とりあえず、どこか暖かい場所に……。", "next": "opt_warm" },
+        { "text": "病院に連れて行くか？", "next": "opt_hospital" }
+      ]
+    },
+    {
+      "tag": "opt_warm",
+      "heroineId": "C",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "player", "text": "とりあえず、どこか暖かい場所に……。" },
+        { "speaker": "桃井らむね", "text": "らむねの家！", "characterImages": [{"character": "C", "imageId": 5}] },
+        { "speaker": "桃井らむね", "text": "見捨てちゃだめ……！ お願い、{player}くん……！", "characterImages": [{"character": "C", "imageId": 5}], "nextTag": "suggestion" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "opt_hospital",
+      "heroineId": "C",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "player", "text": "病院に連れて行くか？" },
+        { "speaker": "桃井らむね", "text": "でも、ここからじゃ遠いし……。", "characterImages": [{"character": "C", "imageId": 7}], "nextTag": "suggestion" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "suggestion",
+      "heroineId": "C",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "らむねの家、ここからすぐなんです！ 連れて行きましょ！？", "characterImages": [{"character": "C", "imageId": 5}] },
+        { "speaker": "桃井らむね", "text": "お風呂に入れて、きれいにしてあげたい。ひとりぼっちじゃないよって、教えてあげたいの。", "characterImages": [{"character": "C", "imageId": 8}] },
+        { "speaker": "桃井らむね", "text": "……ダメ、ですか？ 今日のデート、中止になっちゃうけど……。", "characterImages": [{"character": "C", "imageId": 7}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "わかった。命には代えられないよ。", "next": "decide_accept" },
+        { "text": "いいよ。俺も手伝う。", "next": "decide_help" }
+      ]
+    },
+    {
+      "tag": "decide_accept",
+      "heroineId": "C",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "player", "text": "わかった。命には代えられないよ。" },
+        { "speaker": "桃井らむね", "text": "ありがとうございます！ {player}くんはやっぱり優しい！", "characterImages": [{"character": "C", "imageId": 7}], "nextTag": "move_to_room" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "decide_help",
+      "heroineId": "C",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "player", "text": "いいよ。俺も手伝う。" },
+        { "speaker": "桃井らむね", "text": "ほんとですか？ {player}くんも来てくれるの？", "characterImages": [{"character": "C", "imageId": 5}] },
+        { "speaker": "桃井らむね", "text": "よかった……らむね一人じゃ、不安だったから。", "characterImages": [{"character": "C", "imageId": 2}], "nextTag": "move_to_room" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "move_to_room",
+      "heroineId": "C",
+      "lines": [
+        { "speaker": "", "text": "俺は汚れるのも構わず、段ボール箱ごと子犬を抱え上げた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "あ……{player}くんの服、汚れちゃう……。", "characterImages": [{"character": "C", "imageId": 7}] },
+        { "speaker": "player", "text": "いいよ、洗えば済む話だ。急ごう。" },
+        { "speaker": "桃井らむね", "text": "はいっ！", "characterImages": [{"character": "C", "imageId": 5}], "nextTag": "room_drugs" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "room_drugs",
+      "setTime": "12:30",
+      "forwardTimes": 15,
+      "heroineId": "C",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "15",
+//------ 私の担当範囲 END ------
+      "lines": [
+        { "speaker": "", "text": "らむねのマンションは、そこから徒歩5分ほどの場所にあった。" },
+        { "speaker": "", "text": "オートロックを抜け、彼女の部屋に入る。初めて入る彼女のプライベート空間だ。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "ご、ごめんなさい！ 急だったから、片付けてなくて！ 足の踏み場もないかも！", "characterImages": [{"character": "C", "imageId": 9}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "通された部屋は、ピンクと白を基調とした、いかにも女の子らしい部屋だった。" },
+        { "speaker": "", "text": "ベッドには大量のぬいぐるみ。壁にはフリル付きのカーテン。甘い芳香剤の香りが充満している。" },
+        { "speaker": "", "text": "だが、その可愛らしい空間に、異質なものが混じっていた。" },
+        { "speaker": "", "text": "ローテーブルの上に散らばる、大量の薬の空き殻と未開封の咳止めシロップ。" },
+        { "speaker": "", "text": "さらに、可愛らしいデザインのピルケースには、色とりどりの錠剤が山盛りにされていた。" }
+      ],
+      "choices": [
+        { "text": "これは？", "next": "ask_drugs_1" },
+        { "text": "なにかの病気なのか？", "next": "ask_drugs_2" }
+      ]
+    },
+    {
+      "tag": "ask_drugs_1",
+      "heroineId": "C",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "player", "text": "これは？" },
+        { "speaker": "桃井らむね", "text": "あ、それ？", "characterImages": [{"character": "C", "imageId": 1}] },
+        { "speaker": "桃井らむね", "text": "えへへ、見られちゃった。サプリですよ、サプリ！", "characterImages": [{"character": "C", "imageId": 2}] },
+        { "speaker": "桃井らむね", "text": "らむね、体が弱いから、栄養いっぱい摂らないといけないんです。", "characterImages": [{"character": "C", "imageId": 9}], "nextTag": "drugs_hide" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "ask_drugs_2",
+      "heroineId": "C",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "player", "text": "なにかの病気なのか？" },
+        { "speaker": "桃井らむね", "text": "病気というわけではないですけど……。", "characterImages": [{"character": "C", "imageId": 9}], "nextTag": "drugs_hide" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "drugs_hide",
+      "heroineId": "C",
+      "lines": [
+        { "speaker": "", "text": "彼女は慌ててテーブルの上の錠剤を手で隠すように集め始めた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "サプリメント！ そう、ビタミンとか、肌がきれいになるやつです！", "characterImages": [{"character": "C", "imageId": 2}] },
+        { "speaker": "桃井らむね", "text": "らむね、かわいくなるために一生懸命だから……えへへ、引いちゃいました？", "characterImages": [{"character": "C", "imageId": 3}] },
+        { "speaker": "player", "text": "いや、サプリならいいけど……飲みすぎには気をつけろよ？" },
+        { "speaker": "桃井らむね", "text": "はーい♥ {player}くんに心配してもらえるなら、健康になっちゃうかも！", "characterImages": [{"character": "C", "imageId": 2}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "笑顔で誤魔化されたが、あのパッケージはどう見てもサプリメントではなかった。" },
+        { "speaker": "", "text": "胸騒ぎを覚えるが、今は弱っている子犬が先だ。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "お風呂場、こっちです！ お湯溜めますね！", "characterImages": [{"character": "C", "imageId": 3}], "nextTag": "bathroom" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "bathroom",
+      "heroineId": "C",
+      "lines": [
+        { "speaker": "", "text": "シャワーからぬるま湯を出し、洗面器の中で子犬の体を優しく洗う。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "よしよし、怖くないよー。きれいになろうねー。", "characterImages": [{"character": "C", "imageId": 2}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "らむねの手つきは慣れない様子だったが、懸命に汚れを落としていく。" },
+        { "speaker": "", "text": "泥水が流れ落ちるたび、黒ずんでいた毛の下から、本来の色が現れ始めた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "あ……{player}くん、見て！", "characterImages": [{"character": "C", "imageId": 2}] },
+        { "speaker": "player", "text": "これは……。" },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "泥と油汚れが落ちた子犬は、驚くほど真っ白で、ふわふわとした毛並みをしていた。" },
+        { "speaker": "", "text": "とろりとした大きな瞳が、不安そうに、しかし信頼を寄せるように俺たちを見上げている。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "わぁ……。すっごく、きれい。", "characterImages": [{"character": "C", "imageId": 3}] },
+        { "speaker": "桃井らむね", "text": "泥だらけだったのに、中身はこんなに真っ白だったんだ……。", "characterImages": [{"character": "C", "imageId": 1}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "タオルで水気を拭き取り、ドライヤーで乾かすと、子犬は見違えるように愛らしい姿になった。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "ふわふわだぁ……♥", "characterImages": [{"character": "C", "imageId": 9}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "らむねは子犬を胸に抱きしめ、頬ずりをした。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "温かい……。生きてるね。よかった……本当によかった。", "characterImages": [{"character": "C", "imageId": 9}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "安堵からか、らむねの目に涙が浮かんでいる。", "nextTag": "room_naming" }
+      ]
+    },
+    {
+      "tag": "room_naming",
+      "setTime": "13:30",
+      "forwardTimes": 60,
+      "heroineId": "C",
+      "lines": [
+        { "speaker": "", "text": "きれいになった子犬は、らむねのベッドの上で安心したように丸くなっている。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "お腹空いてるかな？ ドッグフード買ってこなきゃですね。", "characterImages": [{"character": "C", "imageId": 9}] },
+        { "speaker": "桃井らむね", "text": "あとは名前、つけなきゃですね。", "characterImages": [{"character": "C", "imageId": 2}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "らむねは子犬の真っ白な毛並みをじっと見つめ、ふふっと口元を歪めた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "……『マシロ』。", "characterImages": [{"character": "C", "imageId": 1}] },
+        { "speaker": "桃井らむね", "text": "この子の名前は、『マシロ』がいいです。", "characterImages": [{"character": "C", "imageId": 5}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+//------ 私の担当範囲 BEGIN ------
+        { "text": "え、なんでその名前に？", "next": "player_reason" },
+        { "text": "かわいらしい名前だな。", "next": "player_cute" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+//------ 私の担当範囲 BEGIN ------
+      "tag": "player_reason",
+//------ 私の担当範囲 END ------
+      "heroineId": "C",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "player", "text": "え、なんでその名前に？" },
+        { "speaker": "桃井らむね", "text": "だって、見てください。こんなに真っ白で、きれいなんだもん。", "characterImages": [{"character": "C", "imageId": 2}], "nextTag": "heavy_question" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+//------ 私の担当範囲 BEGIN ------
+      "tag": "player_cute",
+//------ 私の担当範囲 END ------
+      "heroineId": "C",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "player", "text": "かわいらしい名前だな。" },
+        { "speaker": "桃井らむね", "text": "でしょ？♥", "characterImages": [{"character": "C", "imageId": 3}], "nextTag": "heavy_question" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "heavy_question",
+      "heroineId": "C",
+      "lines": [
+        { "speaker": "", "text": "マシロは「キャン！」と元気よく吠えた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "いい返事♥", "characterImages": [{"character": "C", "imageId": 9}] },
+        { "speaker": "桃井らむね", "text": "……ねぇ、{player}くん。", "characterImages": [{"character": "C", "imageId": 1}] },
+        { "speaker": "桃井らむね", "text": "この子、前の飼い主さんに捨てられたんですよね。", "characterImages": [{"character": "C", "imageId": 7}] },
+        { "speaker": "桃井らむね", "text": "らむねも……もし、これ以上壊れて、お薬もいっぱい飲んで、{player}くんにいっぱい迷惑かけて重いって思われたら。", "characterImages": [{"character": "C", "imageId": 7}] },
+        { "speaker": "桃井らむね", "text": "この子みたいに、捨てられちゃうのかな？", "characterImages": [{"character": "C", "imageId": 8}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "試すような、縋るような、湿度の高い視線が俺を絡め取る。" },
+        { "speaker": "", "text": "ここでかける言葉を間違えれば、取り返しのつかないことになる。本能がそう警鐘を鳴らした。" }
+      ],
+      "choices": [
+//------ 私の担当範囲 BEGIN ------
+        { "text": "絶対に捨てない。どんなにボロボロになっても、俺が全部受け止める。", "next": "route_devotion" , "nextNodeIdOnEnd": "A1WL_Ramune_D08_1400_event_Shion_Date4_Job_Early"},
+//------ 私の担当範囲 END ------
+        { "text": "この子を見捨てなかった優しいらむねを、俺が見捨てるわけないだろ。", "next": "route_praise" },
+        { "text": "そんなこと言うなよ。いい子にしてれば、捨てたりしないから。", "next": "route_bad" }
+      ]
+    },
+    {
+      "tag": "route_devotion",
+      "heroineId": "C",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "player", "text": "絶対に捨てない。どんなにボロボロになっても、俺が全部受け止める。" },
+        { "speaker": "桃井らむね", "text": "……ほんと？", "characterImages": [{"character": "C", "imageId": 6}] },
+        { "speaker": "桃井らむね", "text": "嘘つきは、泥棒のはじまりですよ？ らむねの心、盗んでおいて……やっぱりいらないって捨てたら、許さないもん。", "characterImages": [{"character": "C", "imageId": 7}] },
+        { "speaker": "player", "text": "嘘じゃない。俺はらむねの全部が好きだから。" },
+        { "speaker": "桃井らむね", "text": "うぅ、{player}くん！ 信じます！", "characterImages": [{"character": "C", "imageId": 5}], "nextTag": "epilogue" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "route_praise",
+      "heroineId": "C",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "player", "text": "この子を見捨てなかった優しいらむねを、俺が見捨てるわけないだろ。" },
+        { "speaker": "桃井らむね", "text": "やさしい？ らむねが？", "characterImages": [{"character": "C", "imageId": 4}] },
+        { "speaker": "player", "text": "ああ。自分のデートより、小さな命を優先したんだ。そんな優しい女の子を、誰が手放すもんか。" },
+        { "speaker": "桃井らむね", "text": "そっか。そう、ですよね！", "characterImages": [{"character": "C", "imageId": 2}] },
+        { "speaker": "桃井らむね", "text": "らむね、間違ってなかったんだ。{player}くんに褒めてもらえるなら……らむね、もっともっと優しい子になります！", "characterImages": [{"character": "C", "imageId": 3}], "nextTag": "epilogue" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "route_bad",
+      "heroineId": "C",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "player", "text": "そんなこと言うなよ。いい子にしてれば、捨てたりしないから。" },
+        { "speaker": "桃井らむね", "text": "……え？", "characterImages": [{"character": "C", "imageId": 4}] },
+        { "speaker": "桃井らむね", "text": "『いい子にしてれば』……？", "characterImages": [{"character": "C", "imageId": 5}] },
+        { "speaker": "桃井らむね", "text": "じゃあ……いい子じゃなくなったら、捨てるんですか？", "characterImages": [{"character": "C", "imageId": 7}] },
+        { "speaker": "player", "text": "いや、そういう意味じゃなくて……迷惑かけないように頑張ろうってことだよ。" },
+        { "speaker": "桃井らむね", "text": "……。", "characterImages": [{"character": "C", "imageId": 7}] },
+        { "speaker": "桃井らむね", "text": "そっか。{player}くんも、ママと一緒なんだ。", "characterImages": [{"character": "C", "imageId": 8}] },
+        { "speaker": "桃井らむね", "text": "らむねが痛い思いをして、いい子のふりをしている時だけ、愛してくれるんですね。", "characterImages": [{"character": "C", "imageId": 12}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "らむねの瞳から、すっと光が消えた。抱きしめられていた子犬が、不安そうに身じろぎをする。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "わかりました。らむね、がんばって『いい子』を演じます。", "characterImages": [{"character": "C", "imageId": 5}] },
+        { "speaker": "桃井らむね", "text": "……でも、もし演じきれなくなったら。", "characterImages": [{"character": "C", "imageId": 6}] },
+        { "speaker": "桃井らむね", "text": "もし演じきれなくなったら。", "characterImages": [{"character": "C", "imageId": 7}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "桃井らむね", "text": "そのときは死んじゃいますね♥", "characterImages": [{"character": "C", "imageId": 3}], "nextTag": "epilogue"}
+      ]
+    },
+    {
+      "tag": "epilogue",
+      "heroineId": "C",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "{player}くん。今日はデートできなかったけど……らむね、もっと素敵な思い出ができました。", "characterImages": [{"character": "C", "imageId": 9}] },
+        { "speaker": "桃井らむね", "text": "二人で協力して、ひとつの命を救った……これって、結婚して子供育ててるみたいじゃないですか？♥", "characterImages": [{"character": "C", "imageId": 3}] },
+        { "speaker": "player", "text": "気が早いな……。" },
+        { "speaker": "桃井らむね", "text": "早くないですよぉ。らむねはずっとそのつもりだもん。", "characterImages": [{"character": "C", "imageId": 2}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "らむねは、マシロを抱いたまま俺に寄り添ってきた。" },
+        { "speaker": "", "text": "温かい子犬と、柔らかいらむねの体温。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "ねぇ、{player}くん。", "characterImages": [{"character": "C", "imageId": 2}] },
+        { "speaker": "桃井らむね", "text": "マシロのパパになってくれますよね？", "characterImages": [{"character": "C", "imageId": 2}] },
+        { "speaker": "桃井らむね", "text": "これから毎日、この部屋に通って……一緒にマシロのお世話、してくれますよね？", "characterImages": [{"character": "C", "imageId": 9}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "逃げ場のない瞳で見つめられ、俺はただ頷くしかなかった。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "そうと決まれば、今すぐに動物病院に連れていきましょう！ きれいになったし！", "characterImages": [{"character": "C", "imageId": 2}] },
+        { "speaker": "player", "text": "ごめん、この後はバイトがあって行けない。" },
+        { "speaker": "桃井らむね", "text": "じゃあ、らむねが行ってきます！", "characterImages": [{"character": "C", "imageId": 5}] },
+        { "speaker": "player", "text": "そ、そうか。よろしく。" },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "てっきり一緒に行くと無理に言われるかと思ったが、そうではなかったので拍子抜けした。" }
+      ]
+    }
+  ]
+}

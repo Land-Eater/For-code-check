@@ -1,0 +1,38 @@
+﻿feature,copy_path,source_path,previous_category,attributed_lines,total_lines,original_line_ranges
+ミントの行動と攻撃アニメーション,code/01_ミントの行動制御/MintBreathAction.cs,Assets/C#/Actor/Behaviours/Actions/MintBreathAction.cs,all,164,164,1-164
+ミントの行動と攻撃アニメーション,code/01_ミントの行動制御/ActorAnimator.cs,Assets/C#/Actor/Behaviours/ActorAnimator.cs,all,78,78,1-78
+ミントの行動と攻撃アニメーション,code/01_ミントの行動制御/IActorAnimation.cs,Assets/C#/Actor/Types/Interfaces/IActorAnimation.cs,all,11,11,1-11
+ミントの行動と攻撃アニメーション,code/01_ミントの行動制御/ActionBase.cs,Assets/C#/Actor/Behaviours/Actions/ActionBase.cs,part,2,36,10-11
+ミントの行動と攻撃アニメーション,code/01_ミントの行動制御/IActionContext.cs,Assets/C#/Actor/Behaviours/Actions/IActionContext.cs,part,2,12,9-10
+形態と動作に応じた文字演出,code/02_プレイヤーの文字演出/PlayerV2TextView.cs,Assets/C#/PlayerV2/Presentation/PlayerV2TextView.cs,all,62,73,1-10; 12-14; 16-18; 20-20; 22-22; 24-24; 26-33; 35-37; 39-43; 45-46; 48-57; 59-73
+形態と動作に応じた文字演出,code/02_プレイヤーの文字演出/FadingAction.cs,Assets/C#/Actor/Behaviours/Steps/FadingAction.cs,all,22,30,1-6; 8-10; 15-17; 19-19; 21-25; 27-30
+形態と動作に応じた文字演出,code/02_プレイヤーの文字演出/DestroyAction.cs,Assets/C#/Actor/Behaviours/Steps/DestroyAction.cs,all,14,17,1-6; 8-8; 10-10; 12-17
+ボスの手との接触・ノックバック,code/03_ボスの手の接触判定/BossHandSensor.cs,Assets/C#/Boss/BossHand/BossHandSensor.cs,all,39,54,2-3; 5-9; 13-18; 21-22; 24-36; 42-47; 49-49; 51-54
+ボスの手との接触・ノックバック,code/03_ボスの手の接触判定/BossHandInteraction.cs,Assets/C#/Boss/BossHand/BossHandInteraction.cs,all,69,100,1-1; 3-10; 12-15; 18-23; 26-26; 28-29; 31-31; 33-33; 35-39; 41-48; 51-51; 54-54; 70-99
+ボスの手との接触・ノックバック,code/03_ボスの手の接触判定/BossHandTrigger.cs,Assets/C#/Boss/BossHand/BossHandTrigger.cs,part,22,67,2-3; 5-8; 10-10; 14-16; 24-24; 42-48; 53-54; 66-67
+ボスの手との接触・ノックバック,code/03_ボスの手の接触判定/BossHandTriggerType.cs,Assets/C#/Boss/BossHand/BossHandTriggerType.cs,all,8,8,1-8
+タイトル・設定UIと設定値管理,code/04_タイトルと設定UI/TitleUIController.cs,Assets/C#/TitleScripts/Controller/TitleUIController.cs,part,75,197,3-13; 23-26; 28-31; 35-36; 38-41; 47-47; 49-61; 63-64; 79-82; 115-119; 125-129; 139-143; 153-154; 184-184; 186-197
+タイトル・設定UIと設定値管理,code/04_タイトルと設定UI/TitleUIModel.cs,Assets/C#/TitleScripts/Model/TitleUIModel.cs,all,19,31,1-8; 12-21; 31-31
+タイトル・設定UIと設定値管理,code/04_タイトルと設定UI/TitleUIView.cs,Assets/C#/TitleScripts/View/TitleUIView.cs,part,45,161,1-1; 3-6; 8-14; 16-16; 18-19; 28-37; 43-43; 46-56; 59-65; 161-161
+タイトル・設定UIと設定値管理,code/04_タイトルと設定UI/UserDataModel.cs,Assets/C#/UserData/UserDataModel.cs,all,42,62,1-6; 8-11; 13-13; 15-17; 20-23; 26-32; 34-34; 36-37; 39-39; 41-42; 44-44; 46-47; 49-49; 51-56; 62-62
+タイトル・設定UIと設定値管理,code/04_タイトルと設定UI/ToggleSwitch.cs,Assets/C#/TitleScripts/ToggleSwitch.cs,all,104,120,1-29; 33-35; 37-40; 51-56; 58-88; 90-120
+スポナーの生成内容切り替え・削除,code/05_スポナーの外部操作/ActorSpawner.cs,Assets/C#/Actor/Spawning/ActorSpawner.cs,part,31,233,177-177; 181-192; 209-212; 218-231
+スポナーの生成内容切り替え・削除,code/05_スポナーの外部操作/ActorLifecycle.cs,Assets/C#/Actor/Runtime/ActorLifecycle.cs,part,15,84,15-16; 19-19; 71-82
+ゴールへの接触とクリア後のカカオ移動,code/06_ゴールとシーン遷移/LoadSceneController.cs,Assets/C#/Goal/LoadSceneController.cs,all,37,37,1-37
+ゴールへの接触とクリア後のカカオ移動,code/06_ゴールとシーン遷移/LoadSceneModel.cs,Assets/C#/Goal/LoadSceneModel.cs,all,18,18,1-18
+ゴールへの接触とクリア後のカカオ移動,code/06_ゴールとシーン遷移/LoadSceneRoot.cs,Assets/C#/Goal/LoadSceneRoot.cs,all,20,20,1-20
+ゴールへの接触とクリア後のカカオ移動,code/06_ゴールとシーン遷移/LoadSceneView.cs,Assets/C#/Goal/LoadSceneView.cs,all,11,11,1-11
+ゴールへの接触とクリア後のカカオ移動,code/06_ゴールとシーン遷移/SceneName.cs,Assets/C#/Goal/Enum(LoadScene)/SceneName.cs,all,13,13,1-13
+ゴールへの接触とクリア後のカカオ移動,code/06_ゴールとシーン遷移/GoalCacaoBreakPresenter.cs,Assets/C#/Goal/GoalCacaoBreakPresenter.cs,part,10,107,2-2; 24-27; 101-105
+ゴールへの接触とクリア後のカカオ移動,code/06_ゴールとシーン遷移/FlowStateMachine.cs,Assets/C#/Boss/FlowStateMachine.cs,part,12,194,8-8; 50-51; 64-65; 78-78; 152-152; 177-179; 185-185; 187-187
+ゴールへの接触とクリア後のカカオ移動,code/06_ゴールとシーン遷移/BossLifetimeScope.cs,Assets/C#/Boss/BossLifetimeScope.cs,part,7,102,6-6; 25-27; 97-99
+HPに応じたブロックの表示変更,code/07_ブロックの破損表示/BreakableBlockView.cs,Assets/C#/Actor/Presentation/BreakableBlockView.cs,all,27,27,1-27
+ボス登場時のマテリアル調整,code/08_ボス登場の見た目調整/BossBodyView.cs,Assets/C#/Boss/Views/BossBodyView.cs,part,7,151,32-32; 41-43; 126-126; 145-146
+既存のActor基盤への接続,references/共通基盤の接続/ActorRoot.cs,Assets/C#/Actor/Core/ActorRoot.cs,part,24,245,123-123; 129-130; 140-146; 148-153; 211-218
+既存のActor基盤への接続,references/共通基盤の接続/ActorContext.cs,Assets/C#/Actor/Core/ActorContext.cs,part,6,65,58-63
+既存のActor基盤への接続,references/共通基盤の接続/ActorModel.cs,Assets/C#/Actor/Core/ActorModel.cs,part,2,77,53-54
+確認用コード・空実装,references/確認用と空実装/ActorSpawnerDeleteTest.cs,Assets/C#/Debug/ActorSpawnerDeleteTest.cs,all,27,27,1-27
+確認用コード・空実装,references/確認用と空実装/RotateWithWASD.cs,Assets/C#/Check/RotateWithWASD.cs,all,26,26,1-26
+確認用コード・空実装,references/確認用と空実装/MintBreathFunction.cs,Assets/C#/MintBreathFunction.cs,all,16,16,1-16
+微小な変更の記録,references/微小な変更/ActorState.cs,Assets/C#/Actor/Types/Enums/ActorState.cs,part,1,28,26-26
+微小な変更の記録,references/微小な変更/PlayerDamageReceiver.cs,Assets/C#/Player/PlayerDamageReceiver.cs,part,1,86,32-32

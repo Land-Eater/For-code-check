@@ -1,0 +1,58 @@
+{
+  "nextNodeIdOnEnd": "D13_0900_event_Himari_Call",
+  "sections": [
+    {
+      "tag": "start",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "setTime": "22:00",
+      "lines": [
+        { "speaker": "system", "text": "さとうましろから\n新着メッセージがあります。" },
+        { "speaker": "佐藤真白", "text": "おかえり、{player}。" },
+        { "speaker": "佐藤真白", "text": "遅かったね。どこ行ってたの？"}
+      ],
+      "choices": [
+        { "text": "ちょっと散歩してただけだよ。", "next": "choice_reply1" },
+        { "text": "全部見てただろ。", "next": "choice_reply2" }
+      ]
+    },
+    {
+      "tag": "choice_reply1",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "lines": [
+        { "speaker": "player", "text": "ちょっと散歩してただけだよ。" },
+        { "speaker": "player", "text": "スマホ落として壊しちゃってさ。災難だったよ。" },
+        { "speaker": "佐藤真白", "text": "そっかー。気をつけてね？"},
+        { "speaker": "佐藤真白", "text": "{player}はおっちょこちょいなんだから。"},
+        { "speaker": "佐藤真白", "text": "でも、無事に帰ってきてよかった。" },
+        { "speaker": "佐藤真白", "text": "本当に、よかった😊" },
+        { "speaker": "佐藤真白", "text": "今日はゆっくり休んでね。" },
+        { "speaker": "佐藤真白", "text": "いい夢、見れるといいね。" },
+        { "speaker": "player", "text": "ありがとう。おやすみ。" },
+        { "speaker": "佐藤真白", "text": "おやすみ、{player}。" }
+      ]
+    },
+    {
+      "tag": "choice_reply2",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "lines": [
+        { "speaker": "player", "text": "全部見てただろ。" },
+        { "speaker": "佐藤真白", "text": "見てた？何を？"},
+        { "speaker": "player", "text": "分かっているはずだろ。メガネのこと。" },
+        { "speaker": "佐藤真白", "text": "ふーん？"},
+        { "speaker": "佐藤真白", "text": "気づいちゃったんだ。"},
+        { "speaker": "佐藤真白", "text": "せっかく、知らないふりしてあげてたのに。" },
+        { "speaker": "佐藤真白", "text": "でも、すごかったよ！ 今日の{player}。" },
+        { "speaker": "佐藤真白", "text": "私の脚本を超えて、あんな風にピンチを切り抜けるなんて。" },
+        { "speaker": "佐藤真白", "text": "最高の主人公だったよ。感動しちゃった。" },
+        { "speaker": "佐藤真白", "text": "やっぱり{player}には、私が必要だよね？" },
+        { "speaker": "佐藤真白", "text": "私が見てないと、{player}はすぐ死んじゃうんだから。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "佐藤真白", "text": "これからずっと、私が守ってあげる。", "isAdvanceDay" : true}
+//------ 私の担当範囲 END ------
+      ]
+    }
+  ]
+}

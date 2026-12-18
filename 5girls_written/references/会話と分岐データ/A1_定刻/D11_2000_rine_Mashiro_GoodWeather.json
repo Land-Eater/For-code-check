@@ -1,0 +1,64 @@
+{
+  "nextNodeIdOnEnd": "D12_1800_event_Player_Snatch",
+  "sections": [
+    {
+      "tag": "start",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "setTime": "20:00",
+      "lines": [
+        { "speaker": "system", "text": "さとうましろから\n新着メッセージがあります。" },
+        {
+          "speaker": "さとうましろ",
+          "text": "明日いい天気になるといいね😊"
+        }
+      ],
+      "choices": [
+        {
+          "text": "そうだね。",
+          "next": "reply_affirmative"
+        },
+        {
+          "text": "悪い方がいい。",
+          "next": "reply_negative"
+        }
+      ]
+    },
+    {
+      "tag": "reply_affirmative",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "lines": [
+        {
+          "speaker": "player",
+          "text": "そうだね。"
+        },
+        {
+          "speaker": "さとうましろ",
+//------ 私の担当範囲 BEGIN ------
+          "text": "がんばって！",
+          "isAdvanceDay" : true
+//------ 私の担当範囲 END ------
+        }
+      ]
+    },
+    {
+      "tag": "reply_negative",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "lines": [
+        {
+          "speaker": "player",
+          "text": "悪い方がいい。"
+        },
+        {
+          "speaker": "さとうましろ",
+//------ 私の担当範囲 BEGIN ------
+          "text": "私は晴れてくれた方がいいなあ。",
+          "isAdvanceDay" : true
+//------ 私の担当範囲 END ------
+        }
+      ]
+    }
+  ]
+}

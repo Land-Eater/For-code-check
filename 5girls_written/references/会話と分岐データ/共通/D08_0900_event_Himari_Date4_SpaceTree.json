@@ -1,0 +1,902 @@
+{
+//------ 私の担当範囲 BEGIN ------
+  "nextNodeIdOnEnd": "A1_WL_true_D08_1200_event_Ramune_Date4_RoundTwoCancel",
+//------ 私の担当範囲 END ------
+  "sections": [
+    {
+      "tag": "start",
+      "setTime": "09:00",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "10",
+//------ 私の担当範囲 END ------
+      "lines": [
+        { "speaker": "system", "allRineCardVisible": true },
+        { "speaker": "", "text": "約束の時間、駅前の広場に到着するや否や、視界が真っ暗になった。柔らかい掌が俺の目を覆っている。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "？？？", "text": "{player}っち！ だーれだ！？" }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "日葵でしょ？", "next": "guess_himari", "effects": { "type": 0, "id": "B", "delta": 1 } },
+        { "text": "真白かなぁ？", "next": "guess_mashiro" },
+        { "text": "もしかして、萩香さん？", "next": "guess_hagika", "effects": { "type": 0, "id": "B", "delta": -1 } }
+      ]
+    },
+    {
+      "tag": "guess_himari",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "4",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "正解早すぎっすよー！ つまんないの！", "appear": "B", "characterImages": [{"character": "B", "imageId": 4}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "ぱっと手が離されると、そこには太陽のような笑顔の日葵がいた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "声色変えるの忘れてた！ 次はもっと低い声で「オレだよオレ」ってやりますね！", "characterImages": [{"character": "B", "imageId": 2}] },
+        { "speaker": "player", "text": "それはそれで怖いよ。", "nextTag": "meet_merge" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "guess_mashiro",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "4",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "違いますってー！ 勘違いするってことは、真白先輩もこういうことやるんですか？", "appear": "B", "characterImages": [{"character": "B", "imageId": 4}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "小さい頃はやってたかな。", "next": "guess_mashiro_kid" },
+        { "text": "いや、日葵のほうが手が小さい気がして。", "next": "guess_mashiro_hand", "effects": { "type": 0, "id": "B", "delta": 2 } }
+      ]
+    },
+    {
+      "tag": "guess_mashiro_kid",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "4",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "あたしが子供だって言いたいんすか？", "characterImages": [{"character": "B", "imageId": 10}] },
+        { "speaker": "中村日葵", "text": "まあ、{player}っちからしたら年下っすもんね！でも、中身は大人っすよ！", "characterImages": [{"character": "B", "imageId": 1}], "nextTag": "meet_merge" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "guess_mashiro_hand",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "4",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "えっ……。", "characterImages": [{"character": "B", "imageId": 5}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "日葵は自分の手をまじまじと見つめ、少し顔を赤くした。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "なんか……そういう細かいとこ見てくれてるの、嬉しいかも。", "characterImages": [{"character": "B", "imageId": 2}], "nextTag": "meet_merge" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "guess_hagika",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "4",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "……ブッブー！ 残念、日葵ちゃんでしたー！", "appear": "B", "characterImages": [{"character": "B", "imageId": 3}] },
+        { "speaker": "中村日葵", "text": "萩香さんって、あの綺麗な人でしょ？あんな大人な人が「だーれだ」なんてやらないっすよ！", "characterImages": [{"character": "B", "imageId": 2}] },
+        { "speaker": "中村日葵", "text": "{player}っち、さてはあのお姉さんに夢中だなー？なんつって！w", "characterImages": [{"character": "B", "imageId": 1}], "nextTag": "meet_merge" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "meet_merge",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "4",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "どうすか？今日の勝負服！ 安かったけど、可愛いでしょ？", "characterImages": [{"character": "B", "imageId": 2}] },
+        { "speaker": "中村日葵", "text": "{player}っちの隣歩くんだから、気合入れないとね！", "characterImages": [{"character": "B", "imageId": 1}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "すごく似合ってるよ。可愛い。", "next": "outfit_cute", "effects": { "type": 0, "id": "B", "delta": 3 } },
+        { "text": "ちょっと大人っぽいな。", "next": "outfit_adult", "effects": { "type": 0, "id": "B", "delta": 1 } }
+      ]
+    },
+    {
+      "tag": "outfit_cute",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "4",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "えへへ、やった！ {player}っちに褒められるのが一番の栄養ドリンクっすね！", "characterImages": [{"character": "B", "imageId": 1}] },
+        { "speaker": "中村日葵", "text": "これ選ぶのに、昨日鏡の前で2時間悩んだ甲斐があったー！", "characterImages": [{"character": "B", "imageId": 3}], "nextTag": "move_spacetree" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "outfit_adult",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "4",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "おっ、分かります？テーマは「背伸び」っす！", "characterImages": [{"character": "B", "imageId": 1}], "nextTag": "move_spacetree" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "move_spacetree",
+      "forwardTimes": 45,
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "さっ、早速行きましょうか！ 東京スペースツリーに！", "characterImages": [{"character": "B", "imageId": 2}] },
+        { "speaker": "中村日葵", "text": "今日は楽しい楽しいスペースツリーデートっすよ！", "characterImages": [{"character": "B", "imageId": 3}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "日葵は俺の腕にギュッと抱きつくと、ぐいぐいと引っ張っていく。" },
+        { "speaker": "", "text": "夏休みのスペースツリーは多くの観光客で賑わっていた。チケットカウンターの列に並びながら、日葵は周囲のカップルや家族連れを眩しそうに見つめている。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "すごい人だねー。みんな幸せそう。", "characterImages": [{"character": "B", "imageId": 4}] },
+        { "speaker": "中村日葵", "text": "……ねえ、{player}っち。あたしたちも、周りから見たらあんな風に見えてるのかな？", "characterImages": [{"character": "B", "imageId": 11}] },
+        { "speaker": "中村日葵", "text": "普通の、幸せなカップルに。", "characterImages": [{"character": "B", "imageId": 12}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "見えてると思うよ。", "next": "look_couple", "effects": { "type": 0, "id": "B", "delta": 2 } },
+        { "text": "日葵が落ち着きないから、兄妹に見えてるかもな。", "next": "look_siblings" },
+        { "text": "どうだろうな。", "next": "look_dunno" }
+      ]
+    },
+    {
+      "tag": "look_couple",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "……そっか。えへへ、なんか照れるな。", "characterImages": [{"character": "B", "imageId": 2}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "日葵は嬉しそうに俺の腕を抱きしめ直した。", "nextTag": "elevator_scene" }
+      ]
+    },
+    {
+      "tag": "look_siblings",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "むー！ ひどい！ ちゃんと恋人に見えるように、もっとくっついてやる！", "characterImages": [{"character": "B", "imageId": 5}], "nextTag": "elevator_scene" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "look_dunno",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "もう、そこは「世界一お似合いのカップルに見えてるよ」くらい言ってくださいよ！", "characterImages": [{"character": "B", "imageId": 4}], "nextTag": "elevator_scene" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "elevator_scene",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+        { "speaker": "", "text": "高速エレベーターに乗り込むと、階数表示が凄まじい勢いで上がっていく。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "うわ、耳キーンってする！ 早っ！", "characterImages": [{"character": "B", "imageId": 2}] },
+        { "speaker": "中村日葵", "text": "ねえ、{player}っち、手繋いでていい？なんか、ちょっと怖いかも。", "characterImages": [{"character": "B", "imageId": 5}] },
+        { "speaker": "", "text": "彼女の手は冷たく、小刻みに震えていた。", "nextTag": "7_deck" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+//------ 私の担当範囲 BEGIN ------
+      "tag": "7_deck",
+//------ 私の担当範囲 END ------
+      "forwardTimes": 30,
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+        { "speaker": "", "text": "展望台に降り立つと、360度のパノラマが広がっていた。眼下には東京の街並みが精巧なジオラマのように広がっている。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "うっわー！すご！高い！", "characterImages": [{"character": "B", "imageId": 3}] },
+        { "speaker": "中村日葵", "text": "見て見て{player}っち！ 人がゴミのようだー！ ……なんてね！", "characterImages": [{"character": "B", "imageId": 3}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "ガラスに張り付くようにして景色を見下ろす日葵。その瞳には、地上の景色がキラキラと映り込んでいる。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "あ！ あれ、あたしたちの大学じゃない？", "characterImages": [{"character": "B", "imageId": 4}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "日葵が指差した先には、確かに見慣れたキャンパスが豆粒のように見えた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "ここから見ると、大学ってあんなにちっちゃいんだね。", "characterImages": [{"character": "B", "imageId": 5}] },
+        { "speaker": "中村日葵", "text": "あの中で、授業受けたり、学食で喋ったり、悩んだりしてるんだもんね。なんか不思議。", "characterImages": [{"character": "B", "imageId": 5}] },
+        { "speaker": "中村日葵", "text": "……ここから見るとさ、悩み事とか全部ちっぽけに見えるね。", "characterImages": [{"character": "B", "imageId": 10}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "彼女の声のトーンが、ふと落ちた気がした。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "……ずっと、ここにいられたらいいのに。", "characterImages": [{"character": "B", "imageId": 11}] },
+        { "speaker": "中村日葵", "text": "嫌なこと全部忘れて、{player}っちと二人だけで、ずっと……この高い場所にいられたら。", "characterImages": [{"character": "B", "imageId": 12}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "そうだな。最高の景色だ。", "next": "view_agree" },
+        { "text": "またいつでも来よう。", "next": "view_promise", "effects": { "type": 0, "id": "B", "delta": 1 } },
+        { "text": "日葵、大丈夫か？", "next": "view_worry", "effects": { "type": 1, "id": "B", "delta": 1 } }
+      ]
+    },
+    {
+      "tag": "view_agree",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "でしょ！ あたし、ここ大好きなんすよ。空に近い場所って、なんか救われる気がして。", "characterImages": [{"character": "B", "imageId": 3}], "nextTag": "glass_floor" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "view_promise",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "……うん。また、連れてきてね。絶対っすからね？", "characterImages": [{"character": "B", "imageId": 12}], "nextTag": "glass_floor" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "view_worry",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "えっ？全然！ 元気モリモリっすよ！", "characterImages": [{"character": "B", "imageId": 1}] },
+        { "speaker": "中村日葵", "text": "ただちょっと、感動しちゃっただけ！ 大丈夫、大丈夫！", "characterImages": [{"character": "B", "imageId": 3}], "nextTag": "glass_floor" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "glass_floor",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+        { "speaker": "", "text": "そう言うと日葵は俺の手を引いた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "あっち！ ガラスの床があるって！ 行ってみよ！", "characterImages": [{"character": "B", "imageId": 3}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "足元が強化ガラス張りになっているエリア。真下には数百メートル下の地面が透けて見えている。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "ひえぇ……！", "characterImages": [{"character": "B", "imageId": 4}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "言いながらも、日葵は恐る恐るガラスの上に足を乗せる。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "{player}っち、絶対離さないでね？もしここが割れて落ちても、手だけは離さないでね？", "characterImages": [{"character": "B", "imageId": 5}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "割れないから大丈夫だよ。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "そういう問題じゃないの！ 気持ちの問題！", "characterImages": [{"character": "B", "imageId": 4}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "彼女は全体重を預けるように俺にしがみついている。その体温と心臓の鼓動が、服越しに伝わってくる。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "……もし二人で落ちたら、怖くないかもね。地面に着く前に空中で結婚式挙げちゃう？", "characterImages": [{"character": "B", "imageId": 1}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "（黙って頷く）", "next": "wedding_nod", "effects": { "type": 2, "id": "B", "delta": 1 } },
+        { "text": "そんな短い結婚式はいやだ。", "next": "wedding_refuse" }
+      ]
+    },
+    {
+      "tag": "wedding_nod",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "{player}っちが支えてくれるなら、あたし、どこまででも行ける気がする。", "characterImages": [{"character": "B", "imageId": 2}], "nextTag": "ticket_reveal" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "wedding_refuse",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "あはは！ 確かに、誓いのキスする暇もないかもね！", "characterImages": [{"character": "B", "imageId": 3}], "nextTag": "ticket_reveal" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "ticket_reveal",
+      "forwardTimes": 35,
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+        { "speaker": "", "text": "しばらく展望台を回った後、俺たちはベンチに腰を下ろした。" },
+        { "speaker": "", "text": "日葵のポケットの中で、スマホがブブブ、と短く振動した。" },
+        { "speaker": "", "text": "彼女の体がびくりと跳ねる。だが、画面を確認しようとはせず、そのまま無視を決め込んだ。" },
+        { "speaker": "player", "text": "見なくていいのか？" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "ん？ああ、いいのいいの！ どうせ迷惑メールか、バイトのグループRINEだし！", "characterImages": [{"character": "B", "imageId": 2}] },
+        { "speaker": "中村日葵", "text": "今は{player}っちとのデート中なんだから。邪魔されたくないし！", "characterImages": [{"character": "B", "imageId": 3}] },
+        { "speaker": "中村日葵", "text": "それよりさ、{player}っち。", "characterImages": [{"character": "B", "imageId": 1}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "日葵は俺の方を向くと、いたずらっぽく笑ってバッグをごそごそと探り始めた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "じ・つ・は！", "characterImages": [{"character": "B", "imageId": 1}] },
+        { "speaker": "中村日葵", "text": "この後のために、とっておきのサプライズを用意してあるのです！ じゃじゃーん！", "characterImages": [{"character": "B", "imageId": 3}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "彼女が取り出したのは、スペースツリーに併設されているプラネタリウムのチケットだった。しかも、カップルシートの特別席だ。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "これ！ 今のプログラム、「星空のウエディング」っていう限定のやつなんだって！ ロマンチックでしょ？", "characterImages": [{"character": "B", "imageId": 2}] },
+        { "speaker": "中村日葵", "text": "ちょっと高かったけど……ここ最近、バイト詰め込んで頑張ったから！ {player}っちと見たくて、奮発しちゃいました！", "characterImages": [{"character": "B", "imageId": 3}] },
+        { "speaker": "中村日葵", "text": "上映開始は11時から！ ちょうどいい時間でしょ？ 満天の星空、二人占めしちゃお！", "characterImages": [{"character": "B", "imageId": 1}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "現在時刻は10時50分。11時から上映となると、終わるのは12時くらいだろう。この後12時かららむねと会う約束をしている。" },
+        { "speaker": "", "text": "プラネタリウムが終わってすぐに解散すれば、10分ほど遅刻するだろうが行けない距離ではない。どうするべきか。" }
+      ],
+      "choices": [
+        { "text": "ありがとう。せっかくだし、見ていこうか。", "next": "branch_a_start", "effects": { "type": 0, "id": "B", "delta": 3 } },
+//------ 私の担当範囲 BEGIN ------
+        { "text": "ごめん、日葵。この後、どうしても外せない用事があるんだ。", "next": "branch_b_start", "effects": { "type": 2, "id": "B", "delta": 3 },
+          "nextNodeIdOnEnd": "A1_WL_true_D08_1200_event_Ramune_Date4_RoundTwoCancel"
+        }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "branch_a_start",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+        { "speaker": "player", "text": "ありがとう。せっかくだし、見ていこうか。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "やった……！ よかったぁ、断られたらどうしようかって、実はすっごいドキドキしてたんだ。", "characterImages": [{"character": "B", "imageId": 2}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "日葵は心底ほっとしたように大きく息を吐き、俺の服の袖をキュッと掴んだ。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "じゃあ、行こ！ 最高のデートの仕上げっすよ！ {player}っちを星の海へご招待～！", "characterImages": [{"character": "B", "imageId": 3}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "っと、その前に少しだけ時間をくれないか？連絡しておかなくてはいけないことがあるんだ。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "いいよ！ プラネタリウムは長いっすからね！", "characterImages": [{"character": "B", "imageId": 1}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "さて、なんと送ろうか。" }
+      ],
+      "choices": [
+        { "text": "らむね、ごめん。諸事情で10分くらい遅れる。", "next": "planetarium_enter", "effects": { "type": "Memo.Add", "value": "SentLate" } },
+        { "text": "らむね、ごめん。今日は行けなくなった。", "next": "planetarium_enter", "effects": { "type": "Memo.Add", "value": "SentCancel" } }
+      ]
+    },
+    {
+      "tag": "planetarium_enter",
+      "forwardTimes": 25,
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "10",
+//------ 私の担当範囲 END ------
+      "lines": [
+        { "speaker": "", "text": "ドーム内に入ると、そこはすでに薄暗く、ひんやりとした静寂に包まれていた。特別カップルシートに案内される。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "ここ、すごくない？ソファふかふか！", "characterImages": [{"character": "B", "imageId": 1}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "隣に座ると、仕切りがあるため世界には二人きりしかいないような錯覚に陥る。距離はゼロに近い。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "……なんか、こうしてくっついて座ると、ちょっと照れるね。", "characterImages": [{"character": "B", "imageId": 1}] },
+        { "speaker": "中村日葵", "text": "あ、でも離れちゃダメっすよ？せっかくのペアシートなんだから！", "characterImages": [{"character": "B", "imageId": 3}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "離れるわけないだろ。むしろもっとくっつこうか？", "next": "seat_cuddle", "effects": { "type": 0, "id": "B", "delta": 1 } },
+        { "text": "日葵が予約してくれた特等席だもんな。堪能するよ。", "next": "seat_enjoy" },
+        { "text": "静かだな。眠っちゃいそうだ。", "next": "seat_sleep" }
+      ]
+    },
+    {
+      "tag": "seat_cuddle",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "10",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "えっ！？……ば、バカ！ ここ公共の場っすよ！？", "characterImages": [{"character": "B", "imageId": 4}] },
+        { "speaker": "中村日葵", "text": "……でも、暗くなったら、ちょっとだけなら……いいけど。", "characterImages": [{"character": "B", "imageId": 5}], "nextTag": "planetarium_show" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "seat_enjoy",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "10",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "えへへ、そうでしょ？奮発した甲斐があったなー。", "characterImages": [{"character": "B", "imageId": 3}], "nextTag": "planetarium_show" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "seat_sleep",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "10",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "ちょっと！ 寝たらデコピンっすよ！", "characterImages": [{"character": "B", "imageId": 4}], "nextTag": "planetarium_show" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "planetarium_show",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "10",
+//------ 私の担当範囲 END ------
+      "lines": [
+        { "speaker": "", "text": "やがて館内の照明がゆっくりと落ちていき、完全な闇が訪れる。" },
+        { "speaker": "", "text": "静かな音楽と共に、ドームいっぱいに満天の星空が投影された。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "……わぁ……。", "characterImages": [{"character": "B", "imageId": 5}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "今宵は、永遠の愛を誓う星々の物語……星空のウエディングへようこそ" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "（……ねえ、{player}っち）", "characterImages": [{"character": "B", "imageId": 2}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "暗闇の中、日葵が囁くような声で話しかけてくる。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "（空ってさ、昼間は青くて何もなさそうなのに、夜になるとこんなにたくさんの星が隠れてるんだね）", "characterImages": [{"character": "B", "imageId": 3}] },
+        { "speaker": "中村日葵", "text": "（人間もそうなのかな）", "characterImages": [{"character": "B", "imageId": 5}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "どういう意味？", "next": "show_meaning" },
+        { "text": "日葵にも、隠してるものがあるのか？", "next": "show_hiding" },
+        { "text": "俺には日葵という太陽が見えてるよ。", "next": "show_sun", "effects": { "type": 0, "id": "B", "delta": 2 } }
+      ]
+    },
+    {
+      "tag": "show_meaning",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "10",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "（ううん、なんとなく）", "characterImages": [{"character": "B", "imageId": 2}] },
+        { "speaker": "中村日葵", "text": "（みんな明るい顔して歩いてるけど、心の中には誰にも見せない宇宙みたいな闇とか、光とか、色々抱えてるのかなって）", "characterImages": [{"character": "B", "imageId": 2}], "nextTag": "planetarium_hand" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "show_hiding",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "10",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "（……鋭いなー、{player}っちは。）", "characterImages": [{"character": "B", "imageId": 12}] },
+        { "speaker": "中村日葵", "text": "（あるよ。……例えば、今すっごくドキドキしてるとか、{player}っちの手を握りたいなーとか！）", "characterImages": [{"character": "B", "imageId": 2}], "nextTag": "planetarium_hand" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "show_sun",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "10",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "（……もう。そういうキザなこと、真顔で言うんすから）", "characterImages": [{"character": "B", "imageId": 5}] },
+        { "speaker": "中村日葵", "text": "（でも……嬉しい。あたしが{player}っちの太陽になれてるなら、頑張って輝き続けなきゃいけないなー）", "characterImages": [{"character": "B", "imageId": 2}], "nextTag": "planetarium_hand" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "planetarium_hand",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "10",
+//------ 私の担当範囲 END ------
+      "lines": [
+        { "speaker": "", "text": "日葵の手が、暗闇の中で俺の手を探り当てた。恐る恐る、指を絡めてくる。彼女の手は小さく震えていて、そして驚くほど熱かった。" },
+        { "speaker": "", "text": "ナレーションが、織姫と彦星、そして星座にまつわる愛の神話を語り続ける。「永遠」や「誓い」という言葉が紡がれるたび、握られた手が強くなるのを感じた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "永遠、かぁ……。", "characterImages": [{"character": "B", "imageId": 12}] },
+        { "speaker": "中村日葵", "text": "ねえ、{player}っち。もし、時間が止められる魔法があったら、どうする？", "characterImages": [{"character": "B", "imageId": 5}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "今ここで止めるよ。", "next": "time_stop", "effects": { "type": 0, "id": "B", "delta": 2 } },
+        { "text": "過去に戻ってやり直したいことがあるかな。", "next": "time_past" },
+        { "text": "未来を早く見てみたい気もする。", "next": "time_future" }
+      ]
+    },
+    {
+      "tag": "time_stop",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "10",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "……！ あたしも。全く同じこと、考えてた。", "characterImages": [{"character": "B", "imageId": 12}] },
+        { "speaker": "中村日葵", "text": "ここなら怖いことなんて何もないし、明日の心配もしなくていい。ただ綺麗な星と、大好きな人がいるだけ。", "characterImages": [{"character": "B", "imageId": 11}] },
+        { "speaker": "中村日葵", "text": "……それが、あたしにとっての天国なのかも。", "characterImages": [{"character": "B", "imageId": 12}], "nextTag": "planetarium_climax" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "time_past",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "10",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "……そっか。そうだよね。", "characterImages": [{"character": "B", "imageId": 12}] },
+        { "speaker": "中村日葵", "text": "あたしも……もし戻れるなら……もっと普通の、なんの心配もない女の子として、{player}っちに出会いたかったな。", "characterImages": [{"character": "B", "imageId": 11}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "今の日葵じゃダメなのか？" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "ダメじゃない！ ダメじゃないけど……もっと、胸張って隣にいたかったっていうか……ごめん、変なこと言った！", "characterImages": [{"character": "B", "imageId": 3}], "nextTag": "planetarium_climax" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "time_future",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "10",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "未来……か。", "characterImages": [{"character": "B", "imageId": 12}] },
+        { "speaker": "中村日葵", "text": "あたし、未来のこと考えるの、ちょっと怖いんだ。", "characterImages": [{"character": "B", "imageId": 11}] },
+        { "speaker": "中村日葵", "text": "この幸せがいつまで続くのかなとか、壊れちゃったらどうしようとか……。だから、今だけでいいの。今この瞬間だけで。", "characterImages": [{"character": "B", "imageId": 10}], "nextTag": "planetarium_climax" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "planetarium_climax",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "10",
+//------ 私の担当範囲 END ------
+      "lines": [
+        { "speaker": "", "text": "日葵は俺の肩に頭を預けてきた。甘いシャンプーの香りが鼻をくすぐる。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "{player}っち。あたしね、今日これが見れて本当によかった。", "characterImages": [{"character": "B", "imageId": 12}] },
+        { "speaker": "中村日葵", "text": "最近、ちょっと疲れちゃってたんだ。色んなことに。自分が何のために生きてるのか、分かんなくなっちゃって。", "characterImages": [{"character": "B", "imageId": 12}] },
+        { "speaker": "中村日葵", "text": "でも、こうして{player}っちの温かさを感じてると……「あたし生きてていいんだ」って思える。", "characterImages": [{"character": "B", "imageId": 11}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "彼女の声が湿り気を帯びる。彼女が今、必死に何かにしがみつこうとしていることだけは痛いほど伝わってきた。" }
+      ],
+      "choices": [
+        { "text": "俺はずっとそばにいるよ。", "next": "support_stay", "effects": { "type": 0, "id": "B", "delta": 2 } },
+        { "text": "日葵は一人じゃない。俺を頼ってくれ。", "next": "support_rely", "effects": { "type": 1, "id": "B", "delta": 2 } },
+        { "text": "何も言わずに抱きしめ返す。", "next": "support_hug", "effects": { "type": 2, "id": "B", "delta": 2 } }
+      ]
+    },
+    {
+      "tag": "support_stay",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "10",
+//------ 私の担当範囲 END ------
+      "lines": [
+        { "speaker": "中村日葵", "text": "……ほんと？嘘じゃない？", "characterImages": [{"character": "B", "imageId": 0}] },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "もしあたしが、{player}っちが思ってるような良い子じゃなくなっても？", "characterImages": [{"character": "B", "imageId": 0}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "中村日葵", "text": "ボロボロで、汚くて、ダメなやつでも……それでも、そばにいてくれる？", "characterImages": [{"character": "B", "imageId": 0}], "nextTag": "planetarium_finish" }
+      ]
+    },
+    {
+      "tag": "support_rely",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "10",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "頼っていいの……？", "characterImages": [{"character": "B", "imageId": 5}] },
+        { "speaker": "中村日葵", "text": "迷惑かけちゃうよ？{player}っちの重荷になっちゃうかもしれないよ？", "characterImages": [{"character": "B", "imageId": 4}] },
+        { "speaker": "中村日葵", "text": "それでも……助けてくれる？", "characterImages": [{"character": "B", "imageId": 5}], "nextTag": "planetarium_finish" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "support_hug",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "10",
+//------ 私の担当範囲 END ------
+      "lines": [
+        { "speaker": "", "text": "言葉の代わりに、彼女の肩を抱く腕に力を込めた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "……っ。あーあ……ずるいよ、{player}っちは。", "characterImages": [{"character": "B", "imageId": 10}] },
+        { "speaker": "中村日葵", "text": "そんなに優しくされたら、もう離れられなくなっちゃうじゃん。", "characterImages": [{"character": "B", "imageId": 12}], "nextTag": "planetarium_finish" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "planetarium_finish",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "10",
+//------ 私の担当範囲 END ------
+      "lines": [
+        { "speaker": "", "text": "頭上のスクリーンでは、無数の流星群が降り注ぐクライマックスを迎えていた――" },
+        { "speaker": "", "text": "プラネタリウムが終わり、陽の光を感じる。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "この後お昼食べていきましょうよ！", "characterImages": [{"character": "B", "imageId": 3}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "その時、ポケットの中でスマホが激しく振動した。時間的に、らむねからの連絡だろう。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "……電話？", "characterImages": [{"character": "B", "imageId": 5}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+//------ 私の担当範囲 BEGIN ------
+        { "text": "うん。少しだけ電話していいか？", "next": "phone_answer_late", "nextNodeIdOnEnd": "A2_WL_late_D08_1200_event_Ramune_Date4_RoundTwoCancel" },
+        { "text": "日葵とのデート中に他のやつの相手なんてしない。", "next": "phone_ignore", "effects": { "type": 2, "id": "B", "delta": 3 }, "nextNodeIdOnEnd":  "WL_Himari_D08_1200_event_Ramune_Date4_RoundTwoCancel"}
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "phone_answer_late",
+      "heroineId": "B",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "いいよ。大事な用事なんすよね。", "characterImages": [{"character": "B", "imageId": 2}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "ありがとう。もしもし。" },
+        { "speaker": "桃井らむね", "text": "「もしもし」じゃないですよ！もう約束の時間ですよ！どこにいるんですか！？" },
+        { "speaker": "player", "text": "ごめん、少しトラブルがあって。10分くらい遅れそうだ。" },
+        { "speaker": "桃井らむね", "text": "はぁ？ トラブルって何？ 電車？ お腹痛い？ ……それとも、女？" },
+        { "speaker": "player", "text": "ち、違うよ。バイト先から急な連絡があって……。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "桃井らむね", "text": "ふーん……。急いでね？ 愛してますよ♥" },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "通話が切れた。じっとりと冷や汗が流れる。" },
+        { "speaker": "player", "text": "日葵、電話終わったよ。" },
+        { "speaker": "player", "text": "ごめん、日葵。悪いけど、このあと用があってお昼は一緒にいられない。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "そっか。仕方ないっすね。あたしはプラネタリウム一緒に見れたから大満足だよ！", "characterImages": [{"character": "B", "imageId": 3}] },
+        { "speaker": "中村日葵", "text": "まあ、あと全然関係ないんすけど、電話の内容少し聞いちゃいました。", "characterImages": [{"character": "B", "imageId": 1}] },
+        { "speaker": "中村日葵", "text": "「彼女とデートしてたから遅れます」って正直に言えばいいのに。あたしは言ってほしいっすよ。", "characterImages": [{"character": "B", "imageId": 2}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "お昼ご飯、行こうか。" }
+      ]
+    },
+    {
+      "tag": "phone_answer_cancel",
+      "heroineId": "B",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "いいよ。大事な用事なんすよね。", "characterImages": [{"character": "B", "imageId": 2}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "ありがとう。" },
+        { "speaker": "player", "text": "もしもし。" },
+        { "speaker": "桃井らむね", "text": "「もしもし」じゃないですよ！もう約束の時間ですよ！どこにいるんですか！？" },
+        { "speaker": "player", "text": "急な用事が入った。今日は行けないかもしれない。" },
+        { "speaker": "桃井らむね", "text": "……。" },
+        { "speaker": "", "text": "沈黙。嵐の前の静けさのような、重苦しい無言が続く。" },
+        { "speaker": "桃井らむね", "text": "……そっか。行けないんだ。行けない「かもしれない」んだ？" },
+        { "speaker": "桃井らむね", "text": "らむねとの約束より、大事な用事なんだね。" },
+        { "speaker": "", "text": "一方的に切られた。" },
+        { "speaker": "player", "text": "日葵、電話終わったよ。" },
+        { "speaker": "player", "text": "お昼ご飯、行こうか。" }
+      ]
+    },
+    {
+      "tag": "phone_ignore",
+      "heroineId": "B",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "大事な用事じゃないの？", "characterImages": [{"character": "B", "imageId": 10}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "今、一番大事なのは日葵だから。この時間を邪魔されたくないんだ。" },
+        { "speaker": "", "text": "俺はポケットの上からスマホの電源を切った。振動が止まり、再び静寂が戻る。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "……そっか。あたしを選んでくれたんだ。", "characterImages": [{"character": "B", "imageId": 11}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "日葵は、まるで子供のように俺の服を握りしめ、さらに深く体を寄せてきた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "嬉しい……。ごめんね、性格悪くて。", "characterImages": [{"character": "B", "imageId": 12}] },
+        { "speaker": "中村日葵", "text": "でも、今は誰にも渡したくないの。世界中が敵になっても、{player}っちだけはあたしの味方でいてほしい。", "characterImages": [{"character": "B", "imageId": 0}] },
+        { "speaker": "中村日葵", "text": "{player}っち……好き。大好き。愛してる……。", "characterImages": [{"character": "B", "imageId": 2}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "俺はこの時、一つの約束を破り、一つの依存を選び取ったのだ。" },
+        { "speaker": "player", "text": "お昼ご飯、行こうか。" }
+      ]
+    },
+    {
+      "tag": "branch_b_start",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+        { "speaker": "player", "text": "ごめん、日葵。この後、どうしても外せない用事があるんだ。" },
+        { "speaker": "", "text": "その言葉が出た瞬間、日葵の時が止まったように見えた。掲げられたチケットが、行き場を失って空中で停止する。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "……え？ あ、えっと……用事？", "characterImages": [{"character": "B", "imageId": 5}] },
+        { "speaker": "中村日葵", "text": "でも、これ、11時からだよ？上映時間は50分くらいだし、終わったらすぐ解散でも……。", "characterImages": [{"character": "B", "imageId": 4}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "12時に待ち合わせがあるんだ。ここから移動するとギリギリで。", "next": "refuse_time" },
+        { "text": "本当にごめん。まさかチケットを用意してくれてるとは思わなくて。", "next": "refuse_apology" },
+        { "text": "どうしても動かせない用事なんだ。", "next": "refuse_important" }
+      ]
+    },
+    {
+      "tag": "refuse_time",
+      "heroineId": "B",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "12時……。そっか……じゃあ、確かに今出ないと、間に合わないね。", "characterImages": [{"character": "B", "imageId": 12}], "nextTag": "refuse_negotiate" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "refuse_apology",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "……うん、そうだよね。サプライズなんてした、あたしが馬鹿だったね。", "characterImages": [{"character": "B", "imageId": 12}] },
+        { "speaker": "中村日葵", "text": "事前に言っとけばよかったね……ごめん、あたしの確認不足！", "characterImages": [{"character": "B", "imageId": 3}], "nextTag": "refuse_negotiate" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "refuse_important",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "……{player}っちがそこまで言うなら、よっぽど大事な用事なんだね。", "characterImages": [{"character": "B", "imageId": 12}], "nextTag": "refuse_negotiate" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "refuse_negotiate",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+        { "speaker": "", "text": "日葵はゆっくりとチケットを下ろした。視線が足元に落ちる。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "……ねえ、{player}っち。その用事って、キャンセルできないの？", "characterImages": [{"character": "B", "imageId": 10}] },
+        { "speaker": "中村日葵", "text": "あたし……このチケット取るの、結構頑張ったんだよ？ その……色々、シフト詰め込んだりしてさ。", "characterImages": [{"character": "B", "imageId": 12}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "本当にごめん。でも、約束を破るわけにはいかないんだ。", "next": "negotiate_fail" },
+        { "text": "埋め合わせは絶対にする。チケット代も払うから。", "next": "negotiate_money" ,"nextNodeIdOnEnd": "Load"}
+      ]
+    },
+    {
+      "tag": "negotiate_fail",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "……そっか。約束、なんだ。", "characterImages": [{"character": "B", "imageId": 10}] },
+        { "speaker": "中村日葵", "text": "{player}っちは律儀だもんね。そういう真面目なところ、好きだよ。", "characterImages": [{"character": "B", "imageId": 12}] },
+        { "speaker": "中村日葵", "text": "……でも、あたしとの約束より、大事なんだね。", "characterImages": [{"character": "B", "imageId": 6}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "日葵はチケットを両手で強く握りしめた。紙が歪む音が、静かな展望台に響く。" },
+        { "speaker": "", "text": "日葵の目元に涙が滲む。だが、彼女はそれを指先で乱暴に拭った。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "……ごめん。重いよね、こういうの。せっかくのデートだったのに、泣いたりして……ごめん。", "characterImages": [{"character": "B", "imageId": 8}] },
+        { "speaker": "中村日葵", "text": "分かってる。{player}っちが忙しいのも、あたしが急すぎたのも。全部あたしが悪いの。", "characterImages": [{"character": "B", "imageId": 9}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "彼女は深呼吸を一つして、顔を上げた。そこには、完璧に作られた元気な笑顔があった。張り付いたような、痛々しい笑顔が。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "行って！ {player}っち！ 大事な用事なんでしょ？遅刻したら大変じゃん！", "characterImages": [{"character": "B", "imageId": 8}] },
+        { "speaker": "中村日葵", "text": "あたしなら大丈夫！ このプラネタリウム、一人で見ても超感動するって評判だし！", "characterImages": [{"character": "B", "imageId": 7}] },
+        { "speaker": "中村日葵", "text": "むしろ、隣に{player}っちがいない方が、星に集中できていいかも！ なんつって！", "characterImages": [{"character": "B", "imageId": 8}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "……本当に、ごめん。また連絡する。", "next": "leave_final" },
+        { "text": "一人にさせて悪かった。次は絶対、一日空けるから。", "next": "leave_final" },
+        { "text": "……行ってくる。", "next": "leave_final" }
+      ]
+    },
+    {
+      "tag": "negotiate_money",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "……は？ お金の問題じゃないよ。", "characterImages": [{"character": "B", "imageId": 13}] },
+        { "speaker": "中村日葵", "text": "あたしが欲しかったのは、チケット代じゃなくて、{player}っちとの時間なのに。", "characterImages": [{"character": "B", "imageId": 11}] },
+        { "speaker": "中村日葵", "text": "お金で解決しようとしないでよ……あたし、そんなに安っぽい女に見える？", "characterImages": [{"character": "B", "imageId": 12}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "最悪の空気が流れる。取り返しがつかないことを言ってしまったようだ。"}
+//------ 私の担当範囲 BEGIN ------
+      ]
+//------ 私の担当範囲 END ------
+    },
+    {
+      "tag": "leave_final",
+      "heroineId": "B",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "7",
+//------ 私の担当範囲 END ------
+      "lines": [
+        { "speaker": "", "text": "後ろ髪を引かれる思いで、俺は背を向けた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "中村日葵", "text": "うん！ いってらっしゃい！ 頑張ってね！", "characterImages": [{"character": "B", "imageId": 8}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "その明るい声は、俺がエレベーターホールに消えるまで、途切れることなく背中に投げかけられていた。" }
+      ]
+    }
+  ]
+}

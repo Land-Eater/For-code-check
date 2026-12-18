@@ -1,0 +1,237 @@
+{
+  "nextNodeIdOnEnd": null,
+  "sections": [
+    {
+      "tag": "start",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "16",
+//------ 私の担当範囲 END ------
+      "setTime": "08:00",
+      "lines": [
+        { "se": "sparrow", "speaker": "", "text": "薄いカーテン越しに、朝の光が部屋に満ちてくる。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "", "text": "隣で浅い呼吸を繰り返していた水無瀬さんが、ゆっくりと目を開けた。長いまつ毛が震え、不安げに宙を彷徨った視線が、俺の顔を見つけて止まる。","appear": "E", "characterImages":[{"character":"E", "imageId": 17}]},
+        { "speaker": "水無瀬紫苑", "text": "あ。", "characterImages":[{"character":"E", "imageId": 1}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "おはようございます。志穂さん。", "next": "reply_shiho" },
+        { "text": "おはようございます。水無瀬さん。", "next": "reply_minase" }
+      ]
+    },
+    {
+      "tag": "reply_shiho",
+      "lines": [
+        { "speaker": "player", "text": "おはようございます。志穂さん。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "水無瀬紫苑", "text": "おはよう。{player}君。名前で呼んでくれるのは嬉しいけど、外ではやめてね。", "characterImages":[{"character":"E", "imageId": 5}], "nextTag": "after_greeting" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "reply_minase",
+      "lines": [
+        { "speaker": "player", "text": "おはようございます。水無瀬さん。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "水無瀬紫苑", "text": "おはよう。{player}君。", "characterImages":[{"character":"E", "imageId": 3}], "nextTag": "after_greeting" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "after_greeting",
+      "lines": [
+        { "speaker": "", "text": "彼女は夢ではないことを確かめるように、そっと俺の頬に触れた。その指先はまだ少し冷たいが、昨夜のような氷の冷たさではない。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "水無瀬紫苑", "text": "本当に、いてくれたのね。", "characterImages":[{"character":"E", "imageId": 3}] },
+        { "speaker": "水無瀬紫苑", "text": "目が覚めたら、また一人ぼっちで、昨日のことは全部悪い夢だったんじゃないかって怖かったの。", "characterImages":[{"character":"E", "imageId": 15}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "約束しましたから。朝起きたら一番に「おはよう」って言うって。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "水無瀬紫苑", "text": "そうね。約束、守ってくれたのね。", "characterImages":[{"character":"E", "imageId": 3}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "水無瀬さんは安堵したように微笑むと、身を起こして伸びをした。" },
+        { "speaker": "", "text": "だが、その穏やかな朝の空気は、唐突な電子音によって切り裂かれた。", "se": "intercom_pingpong" },
+        { "speaker": "", "text": "水無瀬さんの体が跳ね上がり、反射的に俺の腕を掴む。その爪が食い込むほどに強い力だ。" },
+        { "speaker": "", "text": "血の気が引いた顔で、彼女は玄関の方を凝視している。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "水無瀬紫苑", "text": "こんな朝早くに……まさか、あの人？", "characterImages":[{"character":"E", "imageId": 5}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "落ち着いてください。" },
+        { "speaker": "", "text": "俺は彼女の背中をさすりながら、小声で囁く。" },
+        { "speaker": "player", "text": "ここに水無瀬さんがいることを知っている人間は限られています。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "水無瀬紫苑", "text": "でも、もし昨日の電話の件で、ここがバレてしまっていたら。", "characterImages":[{"character":"E", "imageId": 5}] },
+        { "speaker": "水無瀬紫苑", "text": "あの手帳が見つかったら、私、殺されるわ。", "characterImages":[{"character":"E", "imageId": 11}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "恐怖で過呼吸になりそうな彼女を布団に残し、俺は音を立てずに立ち上がった。" },
+        { "speaker": "", "text": "玄関へと続く短い廊下を歩く。足音が心臓の鼓動と重なって聞こえた。" },
+        { "speaker": "", "text": "ドアスコープを覗くべきか？ いや、もし外にいるのがプロなら、スコープ越しに光の変化を悟られるかもしれない。" },
+        { "speaker": "", "text": "俺はドアの横の壁に背中を預け、息を潜めた。", "se": "intercom_ring" },
+        { "speaker": "", "text": "（ドアをノックする音）", "se": "door_knock" },
+        { "speaker": "???", "text": "紫苑さん、いるかい？ 私だ。" },
+        { "speaker": "", "text": "その声を聞いた瞬間、全身の筋肉から力が抜けた。" },
+        { "speaker": "", "text": "聞き間違えるはずがない。低く、落ち着いた、コーヒーの香りと同じくらい馴染み深い声だ。" },
+        { "speaker": "player", "text": "……マスター？" },
+        { "speaker": "", "text": "俺はチェーンをかけたまま、少しだけドアを開けた。" },
+        { "speaker": "", "text": "隙間から見えたのは、いつものエプロン姿ではなく、ラフなシャツを着たマスターの顔だった。しかし、その表情は店で見せる温和なものではなく、鋭く研ぎ澄まされている。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "マスター", "text": "……{player}君？", "appear": "C", "characterImages":[{"character":"C", "imageId": 16}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "マスターの目が驚きに見開かれた。すぐに鋭い視線で俺の全身、そして部屋の奥へと走る。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "マスター", "text": "君がなぜここにいる。まさか、一晩中ここに？", "characterImages":[{"character":"C", "imageId": 16}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "あ、はい。昨日のことがあって、水無瀬さんが一人でいるのは危険だと思って。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "マスター", "text": "そうか。", "characterImages":[{"character":"C", "imageId": 16}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "マスターは一瞬、何かを値踏みするように俺を見た後、ふっと表情を緩めた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "マスター", "text": "君がいてくれてよかったよ。一人で震えているんじゃないかと心配していたんだ。", "characterImages":[{"character":"C", "imageId": 16}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "開けます。", "se": "door_open" },
+        { "speaker": "", "text": "チェーンを外してドアを開け放つと、奥から水無瀬さんが走ってきた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "水無瀬紫苑", "text": "マスター！", "characterImages":[{"character":"E", "imageId": 3}] },
+        { "speaker": "マスター", "text": "おはよう、紫苑さん。驚かせてすまなかったね。", "characterImages":[{"character":"C", "imageId": 16}] },
+        { "speaker": "水無瀬紫苑", "text": "よかった。マスターだったんですね。私、てっきりあの人が来たのかと……。", "characterImages":[{"character":"E", "imageId": 3}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "水無瀬さんはその場に座り込みそうなほどの安堵を見せ、胸を撫で下ろした。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "マスター", "text": "昨日の電話の件で、少し状況が変わった。念のため、周りの様子を見に来たんだが……特に変わったことはなかったかい？", "characterImages":[{"character":"C", "imageId": 16}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "いえ、実は……。" },
+        { "speaker": "", "text": "俺と水無瀬さんは顔を見合わせた。" },
+        { "speaker": "", "text": "昨夜見つけた「手帳」。あれをどうするべきか。" },
+        { "speaker": "", "text": "俺の手元には写真データがある。だが、現物をこの部屋に置いておくのは時限爆弾を抱えているようなものだ。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "水無瀬紫苑", "text": "マスター。これを見てください。", "characterImages":[{"character":"E", "imageId": 5}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "水無瀬さんはクローゼットから黒いライダースジャケットを取り出し、その内ポケットの破れ目から手帳を引っ張り出した。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "マスター", "text": "これは……？", "characterImages":[{"character":"C", "imageId": 16}] },
+        { "speaker": "水無瀬紫苑", "text": "昨日、このジャケットの中から出てきたんです。あの人の……夫の手帳です。", "characterImages":[{"character":"E", "imageId": 13}] },
+        { "speaker": "", "text": "マスターの顔色が変わる。","characterImages":[{"character":"C", "imageId": 20}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "彼は手袋代わりのハンカチを取り出し、慎重に手帳を受け取ると、中身をパラパラと確認した。" },
+        { "speaker": "", "text": "その眼光は、完全に「喫茶店のマスター」のものではなく、「刑事」の目だった。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "マスター", "text": "なるほど。灯台下暗しとはこのことか。", "characterImages":[{"character":"C", "imageId": 20}] },
+        { "speaker": "マスター", "text": "我々が長年追い求め、どうしても尻尾を掴めなかった裏帳簿の一部が、まさかここにあったとはな。", "characterImages":[{"character":"C", "imageId": 18}] },
+        { "speaker": "水無瀬紫苑", "text": "やっぱり、重要なものなんですか？", "characterImages":[{"character":"E", "imageId": 5}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "マスター", "text": "詳しいことは分からないが、これまでの捜査と照合してみる価値はある。", "characterImages":[{"character":"C", "imageId": 22}] },
+        { "speaker": "", "text": "マスターはパタンと手帳を閉じ、懐に深く仕舞い込んだ。" },
+        { "speaker": "マスター", "text": "これは私が預かる。君たちが持っているには危険すぎる。", "characterImages":[{"character":"C", "imageId": 20}] },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "水無瀬紫苑", "text": "はい……お願いします。私には、重すぎて。", "characterImages":[{"character":"E", "imageId": 13}] },
+        { "speaker": "マスター", "text": "{player}君。", "characterImages":[{"character":"C", "imageId": 20}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "はい。" },
+        { "speaker": "", "text": "マスターが鋭い視線を俺に向けた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "マスター", "text": "君は中身を見たか？", "characterImages":[{"character":"C", "imageId": 20}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "……少しだけ。意味の分からない数字と、日付が並んでいました。" },
+        { "speaker": "", "text": "俺は嘘は言っていない。写真は撮ったが、内容は理解できていないのだから。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "マスター", "text": "忘れるんだ。", "characterImages":[{"character":"C", "imageId": 20}] },
+        { "speaker": "マスター", "text": "これは君のような学生が関わっていい世界の話じゃない。", "characterImages":[{"character":"C", "imageId": 18}] },
+        { "speaker": "マスター", "text": "紫苑さんを守ろうとしてくれたその勇気には感謝する。だが、これ以上深入りすれば、君自身の命も危うくなる。", "characterImages":[{"character":"C", "imageId": 20}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "肝に銘じます。", "next": "reply_master_obey" },
+        { "text": "（何も言わない）", "next": "reply_master_silent" }
+      ]
+    },
+    {
+      "tag": "reply_master_obey",
+      "lines": [
+        { "speaker": "player", "text": "肝に銘じます。" },
+        { "speaker": "マスター", "text": "うむ。素直でよろしい。", "characterImages":[{"character":"C", "imageId": 22}], "nextTag": "master_leave" }
+      ]
+    },
+    {
+      "tag": "reply_master_silent",
+      "lines": [
+        { "speaker": "player", "text": "……。", "nextTag": "master_leave" }
+      ]
+    },
+    {
+      "tag": "master_leave",
+      "lines": [
+        { "speaker": "マスター", "text": "では、ひとまず失礼するよ。事態が大きく動いているから、店を開いている余裕はない。少しの間店は臨時休業とさせてくれ。", "characterImages":[{"character":"C", "imageId": 16}] },
+        { "speaker": "", "text": "マスターは足音を忍ばせて去っていった。", "disappear": "C" },
+        { "speaker": "", "text": "ドアが閉まると、部屋には再び静寂が戻る。" },
+        { "speaker": "", "text": "だが、手帳という物理的な爆弾がなくなったことで、空気は確実に軽くなっていた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "水無瀬紫苑", "text": "よかった。マスターに預かってもらえて。", "characterImages":[{"character":"E", "imageId": 3}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "そうですね。これで少しは安心できます。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "水無瀬紫苑", "text": "{player}君。", "characterImages":[{"character":"E", "imageId": 1}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "水無瀬さんが、まっすぐに俺を見つめる。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "水無瀬紫苑", "text": "あなたも、もう忘れて。マスターの言う通りよ。これ以上、あなたを危険な目に合わせたくない。", "characterImages":[{"character":"E", "imageId": 5}] },
+        { "speaker": "水無瀬紫苑", "text": "写真は消してちょうだい。お願いよ。", "characterImages":[{"character":"E", "imageId": 13}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "分かりました。", "next": "reply_shion_agree" },
+        { "text": "何かあった時のために、今はまだ持たせてください。", "next": "reply_shion_refuse" }
+      ]
+    },
+    {
+      "tag": "reply_shion_agree",
+      "lines": [
+        { "speaker": "player", "text": "分かりました。", "nextTag": "morning_promise" }
+      ]
+    },
+    {
+      "tag": "reply_shion_refuse",
+      "lines": [
+        { "speaker": "player", "text": "何かあった時のために、今はまだ持たせてください。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "水無瀬紫苑", "text": "……頑固なのね。", "characterImages":[{"character":"E", "imageId": 7}], "nextTag": "morning_promise" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "morning_promise",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "水無瀬紫苑", "text": "じゃあ、朝ご飯を食べなくちゃ。{player}君はこの後一緒にいてくれる？", "characterImages":[{"character":"E", "imageId": 3}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "この後は萩香さんとの約束があったはずだが……。" }
+      ],
+      "choices": [
+        { "text": "すみませんが、予定があるので一緒にはいれません。", "next": "route_common", "nextNodeIdOnEnd": "A2_WL_late_D09_1030_event_Shuka_Date4_Lab"},
+        { "text": "はい。もちろん。", "next": "route_shion","nextNodeIdOnEnd": "A2_WL_Shion_D09_0830_event_Shion_Stay" }
+      ]
+    },
+    {
+      "tag": "route_common",
+      "lines": [
+        { "speaker": "player", "text": "すみませんが、予定があるので一緒にはいれません。" },
+        { "speaker": "", "text": "約束を破るわけにはいかない。" },
+        { "speaker": "", "text": "水無瀬さんのことはマスターに任せよう。" },
+        { "speaker": "", "text": "俺は約束の場所へ向かう準備を始めた。" }
+      ]
+    },
+    {
+      "tag": "route_shion",
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "player", "text": "はい。もちろん。", "characterImages":[{"character":"E", "imageId": 9}]},
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "やっぱり放っておけない。" },
+        { "speaker": "", "text": "もし夫の組織の人間が家に押しかけたら？" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "", "text": "俺はスマホを取り出し、萩香さんにキャンセルの連絡を入れた。今は、水無瀬さんを守ることだけが最優先だ。"}
+//------ 私の担当範囲 END ------
+      ]
+    }
+  ]
+}

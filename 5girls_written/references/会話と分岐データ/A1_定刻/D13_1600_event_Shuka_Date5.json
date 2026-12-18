@@ -1,0 +1,58 @@
+{
+  "nextNodeIdOnEnd": "D14_1000_rine_Mashiro_Invite",
+  "sections": [
+    {
+      "tag": "start",
+      "setTime": "16:00",
+      "heroineId": "D",
+      "backGroundId": "12",
+      "lines": [
+        { "speaker": "", "text": "最後に、俺は大学へ向かった。" },
+        { "speaker": "", "text": "研究室のドアを叩くと、萩香さんがすぐに出てきた。" },
+        { "speaker": "芳賀萩香", "text": "{player}さん。生存確認完了。", "appear": "D", "characterImages":[{"character":"D", "imageId": 1}] },
+        { "speaker": "芳賀萩香", "text": "五体満足、外傷……治療済み。精神状態、安定。", "characterImages":[{"character":"D", "imageId": 4}] },
+        { "speaker": "芳賀萩香", "text": "……よかった。私の計算通り、あなたは戻ってきましたね。", "characterImages":[{"character":"D", "imageId": 3}] },
+        { "speaker": "player", "text": "萩香さんのデータのおかげです。あれがなかったら、警察は動けなかった。" },
+        { "speaker": "芳賀萩香", "text": "当然です。私の計算に狂いはありません。", "characterImages":[{"character":"D", "imageId": 1}] },
+        { "speaker": "", "text": "萩香さんは胸を張ったが、その目元は少し赤かった。恐らく、結果が出るまで眠れずに待っていたのだろう。" },
+        { "speaker": "芳賀萩香", "text": "それで、{player}さん。", "characterImages":[{"character":"D", "imageId": 3}] },
+        { "speaker": "芳賀萩香", "text": "全ての変数は解決したように見えますが……まだ一つ、未解決事件が残っているのではありませんか？", "characterImages":[{"character":"D", "imageId": 5}] }
+      ],
+      "choices": [
+        { "text": "鋭いですね。", "next": "reply_sharp" },
+        { "text": "気づいてましたか。", "next": "reply_noticed" }
+      ]
+    },
+    {
+      "tag": "reply_sharp",
+      "lines": [
+        { "speaker": "player", "text": "鋭いですね。", "nextTag": "common_main" }
+      ]
+    },
+    {
+      "tag": "reply_noticed",
+      "lines": [
+        { "speaker": "player", "text": "気づいてましたか。", "nextTag": "common_main" }
+      ]
+    },
+    {
+      "tag": "common_main",
+      "lines": [
+        { "speaker": "芳賀萩香", "text": "あなたの脈拍、瞳孔の反応、そして……そのメガネ。", "characterImages":[{"character":"D", "imageId": 3}] },
+        { "speaker": "芳賀萩香", "text": "以前のあなたなら、もっと無防備に笑っていたはずです。", "characterImages":[{"character":"D", "imageId": 2}] },
+        { "speaker": "芳賀萩香", "text": "今のあなたは、何かを演じているように見えます。誰かに見られていることを意識して。", "characterImages":[{"character":"D", "imageId": 5}] },
+        { "speaker": "player", "text": "……。" },
+        { "speaker": "芳賀萩香", "text": "詳しくは聞きません。聞けば、私もその観測者のターゲットになる可能性がある。", "characterImages":[{"character":"D", "imageId": 3}] },
+        { "speaker": "芳賀萩香", "text": "ですが、覚えておいてください。", "characterImages":[{"character":"D", "imageId": 2}] },
+        { "speaker": "芳賀萩香", "text": "私は科学者です。観測されない事象などないし、解けない問いなどありません。", "characterImages":[{"character":"D", "imageId": 1}] },
+        { "speaker": "芳賀萩香", "text": "もしあなたが、その方との対峙に詰まったら……いつでも私のラボに来てください。", "characterImages":[{"character":"D", "imageId": 5}] },
+        { "speaker": "芳賀萩香", "text": "論理と計算で、その神様の脚本を書き換えてみせますから。", "characterImages":[{"character":"D", "imageId": 4}] },
+        { "speaker": "player", "text": "心強いです。ありがとう、萩香さん。" },
+        { "speaker": "", "text": "萩香さんは少し背伸びをして、俺の頭をぽんぽんと撫でた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "よく頑張りました。花丸です。", "characterImages":[{"character":"D", "imageId": 4}], "isAdvanceDay" : true}
+//------ 私の担当範囲 END ------
+      ]
+    }
+  ]
+}

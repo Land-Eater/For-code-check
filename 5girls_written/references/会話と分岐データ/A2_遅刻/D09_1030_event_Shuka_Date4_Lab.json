@@ -1,0 +1,257 @@
+{
+  "nextNodeIdOnEnd": "Load",
+  "sections": [
+    {
+      "tag": "start",
+//------ 私の担当範囲 BEGIN ------
+      "backGroundId": "14",
+//------ 私の担当範囲 END ------
+      "setTime": "10:30",
+      "lines": [
+        { "speaker": "", "text": "指定された部屋の前に立つと、ちょうどドアが開く。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "{player}さん。定刻の四分前。誤差範囲内です。", "appear": "D", "characterImages":[{"character":"D", "imageId": 1}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "その目は相変わらず冷静で、世界の全てを測定しているみたいだった。" },
+        { "speaker": "player", "text": "おはよう、萩香さん。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "おはようございます。顔色が、普段より不安定ですね。", "characterImages":[{"character":"D", "imageId": 1}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "え。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "睡眠不足。もしくは精神的ストレス。どちらか、あるいは両方。", "characterImages":[{"character":"D", "imageId": 2}] },
+        { "speaker": "芳賀萩香", "text": "今のあなたは、いつもの「あなた」と比べてノイズが多い。", "characterImages":[{"character":"D", "imageId": 1}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "ちょっと夜更かししただけだよ。", "next": "c1_night_owl" },
+        { "text": "……色々あって。ちゃんと話すと長くなる。", "next": "c1_complicated" }
+      ]
+    },
+    {
+      "tag": "c1_night_owl",
+      "lines": [
+        { "speaker": "player", "text": "ちょっと夜更かししただけだよ。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "了解しました。では、その説明を採用します。", "characterImages":[{"character":"D", "imageId": 2}] },
+        { "speaker": "芳賀萩香", "text": "ただし、あなたの脈拍は嘘をつくので、後で整合性を取ります。", "characterImages":[{"character":"D", "imageId": 1}], "nextTag": "merge_enter_room" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "c1_complicated",
+      "lines": [
+        { "speaker": "player", "text": "……色々あって。ちゃんと話すと長くなる。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "長さは問題ではありません。必要なのは情報の精度です。", "characterImages":[{"character":"D", "imageId": 5}] },
+        { "speaker": "芳賀萩香", "text": "ですが、あなたが今ここに来た。それは「話す価値がある」とあなたが判断した、ということですね。", "characterImages":[{"character":"D", "imageId": 1}], "nextTag": "merge_enter_room" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "merge_enter_room",
+      "lines": [
+        { "speaker": "", "text": "俺は少しドキリとした。" },
+        { "speaker": "", "text": "朝一番の、マスターと水無瀬さんのやり取り。あの張り詰めた空気と、手帳の件。" },
+        { "speaker": "", "text": "マスターに「忘れろ」と言われ、現場を離れてきたものの、まだ心臓が早鐘を打っている。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "座ってください。", "characterImages":[{"character":"D", "imageId": 3}] },
+        { "speaker": "芳賀萩香", "text": "ここはシェルターです。外部の不確定要素は、この分厚い壁が遮断してくれます。", "characterImages":[{"character":"D", "imageId": 4}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "促されて、彼女の隣の椅子に腰を下ろす。" },
+        { "speaker": "", "text": "サーバーのファンの音だけが低く響く、静寂の空間。" },
+        { "speaker": "", "text": "不思議と、ここにいるだけで呼吸が整っていく感覚があった。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "今日は「デート」の約束でしたね。", "characterImages":[{"character":"D", "imageId": 1}] },
+        { "speaker": "芳賀萩香", "text": "研究室でデートなど、一般的な恋愛の定義からは逸脱している自覚はありますが。", "characterImages":[{"character":"D", "imageId": 2}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "俺は、ここが好きですよ。萩香さんの城って感じで。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "城、ですか。", "characterImages":[{"character":"D", "imageId": 3}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "彼女は少し自嘲気味に笑った。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "ここは城というより、独房に近い。", "characterImages":[{"character":"D", "imageId": 4}] },
+        { "speaker": "芳賀萩香", "text": "完璧でなければならないという強迫観念から逃れるための、私だけの密室。", "characterImages":[{"character":"D", "imageId": 5}] },
+        { "speaker": "芳賀萩香", "text": "でも、あなたが私の……になってから、ここは密室から居場所に変わりました。", "characterImages":[{"character":"D", "imageId": 6}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "萩香さんが立ち上がり、電気ケトルでお湯を沸かし始めた。" },
+        { "speaker": "", "text": "慣れた手付きで紅茶を淹れる。彼女の動作には一切の無駄がない。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "どうぞ。アールグレイです。ベルガモットの香りは鎮静作用があります。", "characterImages":[{"character":"D", "imageId": 1}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "ありがとうございます。萩香さんは飲まないんですか？" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "私は……今は、結構です。", "characterImages":[{"character":"D", "imageId": 4}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "彼女は一瞬、自分の腹部あたりに視線を落とし、すぐに顔を上げた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "{player}さん。", "characterImages":[{"character":"D", "imageId": 1}] },
+        { "speaker": "芳賀萩香", "text": "あなたのその強張った顔を中和するために、今日は特別なデータを開示します。", "characterImages":[{"character":"D", "imageId": 4}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "特別なデータ？" },
+        { "speaker": "", "text": "彼女は机の鍵付きの引き出しを開けた。" },
+        { "speaker": "", "text": "そこから取り出したのは、小さな、くたびれたぬいぐるみだった。" },
+        { "speaker": "", "text": "目がボタンでできていて、少し不格好な、謎の生き物。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "これ……「モフ八郎」と言います。", "characterImages":[{"character":"D", "imageId": 5}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "モフ八郎……？" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "私が幼い頃から持っている、唯一の非論理的な友人です。", "characterImages":[{"character":"D", "imageId": 2}] },
+        { "speaker": "芳賀萩香", "text": "辛い時、計算が合わない時、論理が破綻しそうな時……彼を触っていると、世界が許される気がするんです。", "characterImages":[{"character":"D", "imageId": 3}] }
+//------ 私の担当範囲 END ------
+      ],
+      "choices": [
+        { "text": "可愛いですね。萩香さんに似てるかも。", "next": "c2_looks_like", "effects":{"type": 0, "id": "D", "delta": 1} },
+        { "text": "意外です。そんな可愛い趣味があったなんて。", "next": "c2_gap_moe", "effects":{"type": 0, "id": "D", "delta": 1} }
+      ]
+    },
+    {
+      "tag": "c2_looks_like",
+      "lines": [
+        { "speaker": "player", "text": "可愛いですね。萩香さんに似てるかも。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "似ていません。彼は綿と布ですが、私は有機生命体です。", "characterImages":[{"character":"D", "imageId": 1}] },
+        { "speaker": "player", "text": "そういうとこじゃなくて……大切にされてるんだなって、分かるところが。", "nextTag": "merge_experiment1" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+      "tag": "c2_gap_moe",
+      "lines": [
+        { "speaker": "player", "text": "意外です。そんな可愛い趣味があったなんて。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "ギャップ萌え、というやつでしょうか。計算通りです。……嘘です、ただ恥ずかしいだけです。", "characterImages":[{"character":"D", "imageId": 2}], "nextTag": "merge_experiment1" }
+//------ 私の担当範囲 END ------
+      ]
+    },
+    {
+//------ 私の担当範囲 BEGIN ------
+      "tag": "merge_experiment1",
+//------ 私の担当範囲 END ------
+      "lines": [
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "貸してあげます。", "characterImages":[{"character":"D", "imageId": 1}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "彼女はモフ八郎を俺の手に乗せると、その上から自分の手を重ねた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "今のあなたには、不安というノイズが多すぎる。", "characterImages":[{"character":"D", "imageId": 2}] },
+        { "speaker": "芳賀萩香", "text": "モフ八郎の触感と……私の体温で、上書き保存してください。", "characterImages":[{"character":"D", "imageId": 4}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "重ねられた手。薄暗い部屋。" },
+        { "speaker": "", "text": "俺たちはしばらく言葉もなく、ただ互いの存在を確かめ合うように見つめ合った。" },
+        { "speaker": "", "text": "彼女の頬が朱に染まり、整った唇が何かを言いたげに微かに開く。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "……{player}さん。", "characterImages":[{"character":"D", "imageId": 4}] },
+        { "speaker": "芳賀萩香", "text": "実験、してみませんか。", "characterImages":[{"character":"D", "imageId": 5}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "実験？" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "心拍数の上昇と、幸福感の相関関係について。", "characterImages":[{"character":"D", "imageId": 3}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "芳賀萩香", "text": "……目を、閉じてください。", "nextTag": "merge_experiment2", "disappear": "D"}
+//------ 私の担当範囲 BEGIN ------
+      ]
+    },
+    {
+      "tag": "merge_experiment2",
+      "backGroundId": "10",
+      "lines": [
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "言われるがままに目を閉じる。" },
+        { "speaker": "", "text": "衣擦れの音。近づく気配。" },
+        { "speaker": "芳賀萩香", "text": "……ん。" },
+        { "speaker": "", "text": "長く、甘い口づけ……ではなかった。" },
+        { "speaker": "芳賀萩香", "text": "やはり無理です。あなたを汚すわけにはいかない。", "nextTag": "merge_experiment3" }
+//------ 私の担当範囲 BEGIN ------
+      ]
+    },
+    {
+      "tag": "merge_experiment3",
+      "backGroundId": "14",
+      "lines": [
+        { "speaker": "", "text": "目を開けると、耳まで真っ赤になった萩香さんが、照れ隠しのように顔を背けていた。", "characterImages":[{"character":"D", "imageId": 2}], "appear": "D"},
+//------ 私の担当範囲 END ------
+        { "speaker": "芳賀萩香", "text": "{player}さん。"},
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "私は、あなたという存在を「私の世界の定義」に組み込みたい。", "characterImages":[{"character":"D", "imageId": 1}] },
+        { "speaker": "芳賀萩香", "text": "ずっと、この研究室で……あるいは私の人生という時間軸で、観測し続けたい。", "characterImages":[{"character":"D", "imageId": 2}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "芳賀萩香", "text": "あなたはどうですか？", "characterImages":[{"character":"D", "imageId": 7}] },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "私という、面倒で、歪で、完璧とは程遠い人間を愛し続けてくれますか？", "characterImages":[{"character":"D", "imageId": 1}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "彼女は鎧を脱ぎ捨て、剥き出しの心で俺に触れようとしている。" },
+        { "speaker": "", "text": "だが、俺の心には、まだ「朝の出来事」や「他の誰か」の影が過る。" },
+        { "speaker": "", "text": "俺は、どう答えるべきだろうか。" }
+      ],
+      "choices": [
+        { "text": "もちろんです。俺も萩香さんしか見えません。", "next": "route_hagika_locked", "effects":{"type": 0, "id": "D", "delta": 5} },
+        { "text": "萩香さんは大切です。でも、少し考えさせてください。", "next": "route_himari_possible", "effects":{"type": 0, "id": "D", "delta": -1} }
+      ]
+    },
+    {
+      "tag": "route_hagika_locked",
+      "lines": [
+        { "speaker": "player", "text": "もちろんです。俺も萩香さんしか見えません。" },
+        { "speaker": "player", "text": "不完全なところも含めて、俺はあなたのことが好きなんです。" },
+        { "speaker": "", "text": "俺の言葉を聞いた瞬間、彼女の体がびくりと震えた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "……！", "characterImages":[{"character":"D", "imageId": 5}] },
+        { "speaker": "芳賀萩香", "text": "論理的根拠の薄弱な、感情的な言葉……。", "characterImages":[{"character":"D", "imageId": 3}] },
+        { "speaker": "芳賀萩香", "text": "なのに、どうしてこんなに……胸の奥が満たされるのでしょう。", "characterImages":[{"character":"D", "imageId": 4}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "萩香さんは顔を上げると、潤んだ瞳で俺を見つめた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "責任、取ってくださいね。", "characterImages":[{"character":"D", "imageId": 3}] },
+        { "speaker": "芳賀萩香", "text": "私の鎧を解いてしまったのは、あなたなのですから。", "characterImages":[{"character":"D", "imageId": 4}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "彼女は伸び上がり、俺の頬にそっと口づけた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "契約成立、です。", "characterImages":[{"character":"D", "imageId": 4}] },
+        { "speaker": "芳賀萩香", "text": "もう、逃しませんよ。あなたは私の、最重要サンプルなのですから。", "characterImages":[{"character":"D", "imageId": 4}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "その笑顔は、いつもの冷静な仮面の下に隠されていた、年相応の少女のような無邪気さに満ちていた。" },
+        { "speaker": "", "text": "俺はこの先、彼女の全てを受け止め、支えていくことになるのだろう。" },
+        { "speaker": "", "text": "研究室の扉は、外の世界を遮断するように固く閉ざされていた。" }
+      ]
+    },
+    {
+      "tag": "route_himari_possible",
+      "lines": [
+        { "speaker": "player", "text": "萩香さんは大切です。でも、少し考えさせてください。" },
+        { "speaker": "", "text": "部屋の空気が、一瞬で凍りついたように感じた。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "保留？", "characterImages":[{"character":"D", "imageId": 2}] },
+        { "speaker": "芳賀萩香", "text": "それは、演算に必要なデータが不足しているからですか？", "characterImages":[{"character":"D", "imageId": 5}] },
+        { "speaker": "芳賀萩香", "text": "それとも、私が存在を認識していない変数が、あなたの中に存在するからですか？", "characterImages":[{"character":"D", "imageId": 2}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "俺の中に、まだ整理しきれていない気持ちがあるんです。" },
+        { "speaker": "player", "text": "中途半端な気持ちで、萩香さんの世界に踏み込むのは失礼だと思って。" },
+        { "speaker": "", "text": "日葵の笑顔が脳裏をよぎる。" },
+        { "speaker": "", "text": "あの日、「{player}っちだけは味方でいて」と泣いた彼女を、俺は見捨てることができるのか。" },
+        { "speaker": "", "text": "その迷いが、どうしても拭いきれない。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "なるほど。", "characterImages":[{"character":"D", "imageId": 2}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "萩香さんはゆっくりと俺から体を離し、モフ八郎を引き出しにしまった。" },
+        { "speaker": "", "text": "鍵をかける音が、やけに冷たく響く。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "理解しました。あなたは優しい人だ。", "characterImages":[{"character":"D", "imageId": 6}] },
+        { "speaker": "芳賀萩香", "text": "とても優しい人だ。", "characterImages":[{"character":"D", "imageId": 3}] },
+        { "speaker": "芳賀萩香", "text": "嘘をついて私を安心させるよりも、誠実な保留を選んだ。", "characterImages":[{"character":"D", "imageId": 6}] },
+        { "speaker": "芳賀萩香", "text": "ですが、論理的には拒絶と大差ありません。", "characterImages":[{"character":"D", "imageId": 2}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "player", "text": "萩香さん、俺は……。" },
+//------ 私の担当範囲 BEGIN ------
+        { "speaker": "芳賀萩香", "text": "今日はここまでにしましょう。", "characterImages":[{"character":"D", "imageId": 1}] },
+        { "speaker": "芳賀萩香", "text": "私の精神安定性が、これ以上の負荷に耐えられそうにありません。", "characterImages":[{"character":"D", "imageId": 1}] },
+//------ 私の担当範囲 END ------
+        { "speaker": "", "text": "彼女はモニターに向き直り、キーボードを叩き始めた。" },
+        { "speaker": "", "text": "その背中は、最初に入室した時よりもずっと小さく、頑なに見えた。" },
+        { "speaker": "", "text": "俺は逃げるように研究室を後にした。" }
+      ]
+    }
+  ]
+}

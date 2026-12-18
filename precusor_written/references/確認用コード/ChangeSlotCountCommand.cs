@@ -1,0 +1,30 @@
+// ============================================================
+// 機能: 動作確認用コードと未完成のCommand
+// このファイルの役割: OnExecuteはModel取得後に空ブロック。未完成の処理。
+// 担当区分: 担当中心 / Land-Eater
+// 全行がGit上で対象作者に帰属します。原著者・設計者・実際の入力者を保証するものではありません。
+// 元ファイル: UnityProject/MingeSummer2026_Team1/Assets/Scripts/Qframeworks/Gimmick/ClipBoard/Command/ChangeSlotCountCommand.cs
+// 帰属行: 20 / 20（空行・コメント含む）
+// 対象版: 現在の実装 b1ad331131833a8978970e7aa115a0215f4e3cb0
+// 説明用の冒頭コメントと担当マーカー以外、元コード本文は保持しています。
+// ============================================================
+using UnityEngine;
+using QFramework;
+
+public class ChangeSlotCountCommand : AbstractCommand
+{
+    private ClipBoardModel _model;
+    private int _newCount;
+
+    public ChangeSlotCountCommand(int newCount)
+    {
+        _newCount = newCount;
+    }
+
+    protected override void OnExecute()
+    {
+        _model = this.GetModel<ClipBoardModel>();
+        if (_model != null)
+        {}
+    }
+}

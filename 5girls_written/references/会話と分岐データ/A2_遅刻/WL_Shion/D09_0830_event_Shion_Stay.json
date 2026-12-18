@@ -1,0 +1,143 @@
+{
+  "nextNodeIdOnEnd": "Load",
+  "sections": [
+    {
+      "tag": "start",
+      "setTime": "08:30",
+      "backGroundId": "16",
+      "lines": [
+        { "speaker": "player", "text": "今日は一日、ここにいます。" },
+        { "speaker": "水無瀬紫苑", "text": "ずるい人ね。そんなことを言われたら……もう二度と、この部屋から帰したくなくなってしまうわ。", "characterImages":[{"character":"E", "imageId": 5}], "appear": "E" },
+        { "speaker": "水無瀬紫苑", "text": "ふふ、決めたわ。", "characterImages":[{"character":"E", "imageId": 3}] },
+        { "speaker": "水無瀬紫苑", "text": "今日はおこもりデートにしましょう。外の世界なんて、全部忘れて。", "characterImages":[{"character":"E", "imageId": 9}] },
+        { "speaker": "水無瀬紫苑", "text": "さあ、朝ごはんを作りましょう。冷蔵庫には……卵と、少しの野菜しかないけれど。", "characterImages":[{"character":"E", "imageId": 3}], "nextTag": "scene_kitchen" }
+      ]
+    },
+    {
+      "tag": "scene_kitchen",
+      "lines": [
+        { "speaker": "", "text": "狭いキッチンに二人で立つ。肩が触れ合うほどの距離だ。" },
+        { "speaker": "水無瀬紫苑", "text": "メニューはオムライスでいいかしら？", "characterImages":[{"character":"E", "imageId": 3}] },
+        { "speaker": "player", "text": "最高です。手伝いますよ。" },
+        { "speaker": "水無瀬紫苑", "text": "ありがとう。じゃあ、{player}君は玉ねぎをみじん切りにしてくれる？", "characterImages":[{"character":"E", "imageId": 9}], "se": "cutting_sound" },
+        { "speaker": "", "text": "俺たちが料理を始めると、水無瀬さんの表情が少し強張った。" },
+        { "speaker": "", "text": "手つきは手慣れている。あまりにも手慣れすぎている。無駄がなく、機械のように正確だ。" },
+        { "speaker": "水無瀬紫苑", "text": "……みじん切りの大きさは、3ミリ角で揃えてね。大きすぎると口当たりが悪くなるから。", "characterImages":[{"character":"E", "imageId": 3}] },
+        { "speaker": "水無瀬紫苑", "text": "炒める時は、お米一粒一粒に油が回るように……。", "characterImages":[{"character":"E", "imageId": 3}] }
+      ],
+      "choices": [
+        { "text": "志穂さん、ここは料亭じゃないですよ。", "next": "kitchen_reply1" },
+        { "text": "もっと適当でいいですよ。", "next": "kitchen_reply2" },
+        { "text": "誰かに言われたんですか？", "next": "kitchen_reply3" }
+      ]
+    },
+    {
+      "tag": "kitchen_reply1",
+      "lines": [
+        { "speaker": "player", "text": "志穂さん、ここは料亭じゃないですよ。", "nextTag": "kitchen_reply" }
+      ]
+    },
+    {
+      "tag": "kitchen_reply2",
+      "lines": [
+        { "speaker": "player", "text": "もっと適当でいいですよ。", "nextTag": "kitchen_reply" }
+      ]
+    },
+    {
+      "tag": "kitchen_reply3",
+      "lines": [
+        { "speaker": "player", "text": "誰かに言われたんですか？", "nextTag": "kitchen_reply" }
+      ]
+    },
+    {
+      "tag": "kitchen_reply",
+      "lines": [
+        { "speaker": "水無瀬紫苑", "text": "え……？", "characterImages":[{"character":"E", "imageId": 1}] },
+        { "speaker": "水無瀬紫苑", "text": "でも……完璧に作らないと、叱られるわ。", "characterImages":[{"character":"E", "imageId": 5}] },
+        { "speaker": "水無瀬紫苑", "text": "「餌を作ってるんじゃない」って、お皿をひっくり返されて……。", "characterImages":[{"character":"E", "imageId": 13}] },
+        { "speaker": "", "text": "彼女の手が止まり、小刻みに震え出した。フラッシュバックだ。" },
+        { "speaker": "", "text": "俺は後ろから彼女の手を、包丁ごとそっと包み込んだ。" },
+        { "speaker": "player", "text": "大丈夫。俺はそんなことしません。" },
+        { "speaker": "player", "text": "それに、俺は完璧な料理が食べたいんじゃなくて、志穂さんと楽しく作りたいんです。" },
+        { "speaker": "player", "text": "ほら、見てください。俺の切った玉ねぎ、大きさバラバラでしょ？" },
+        { "speaker": "", "text": "俺がまな板を指差すと、水無瀬さんは目をぱちくりとさせた。" },
+        { "speaker": "水無瀬紫苑", "text": "……本当だわ。ひどい大きさ。", "characterImages":[{"character":"E", "imageId": 5}] },
+        { "speaker": "player", "text": "でしょ？ でも、これが美味しくなるんです。手作りの味ってやつですよ。" },
+        { "speaker": "水無瀬紫苑", "text": "そうね。……そうだったわ。", "characterImages":[{"character":"E", "imageId": 15}] },
+        { "speaker": "水無瀬紫苑", "text": "私、料理なんて、本当は目分量でドバっと入れるのが好きだったの。", "characterImages":[{"character":"E", "imageId": 3}] },
+        { "speaker": "", "text": "彼女の肩から力が抜けた。" },
+        { "speaker": "水無瀬紫苑", "text": "じゃあ、ケチャップも多めにしちゃおうかしら。私、濃い味が好きなのよ、本当は。", "characterImages":[{"character":"E", "imageId": 9}] },
+        { "speaker": "player", "text": "いいですね。たっぷり入れましょう。" },
+        { "speaker": "", "text": "キッチンに、ケチャップとバターの焦げる香ばしい匂いが充満する。", "nextTag": "scene_living" }
+      ]
+    },
+    {
+      "tag": "scene_living",
+      "backGroundId": "living",
+      "lines": [
+        { "speaker": "", "text": "ダイニングテーブルはないので、ローテーブルに皿を並べて床に座る。" },
+        { "speaker": "", "text": "目の前には、少し形がいびつで、やたらと巨大なオムライスが二つ。" },
+        { "speaker": "水無瀬紫苑", "text": "……ねえ、{player}君。", "characterImages":[{"character":"E", "imageId": 1}] },
+        { "speaker": "水無瀬紫苑", "text": "仕上げ、やっていい？", "characterImages":[{"character":"E", "imageId": 3}] },
+        { "speaker": "player", "text": "仕上げ？" },
+        { "speaker": "水無瀬紫苑", "text": "メイド喫茶でやるんでしょう？ ケチャップでお絵描き。", "characterImages":[{"character":"E", "imageId": 9}] },
+        { "speaker": "player", "text": "あはは、よく知ってますね。どうぞ。" },
+        { "speaker": "", "text": "水無瀬さんはケチャップの容器を手に取ると、真剣な眼差しでオムライスに向かった。" },
+        { "speaker": "", "text": "震える手で、彼女が描いたのは。" },
+        { "speaker": "player", "text": "これは……ドクロマーク？" },
+        { "speaker": "水無瀬紫苑", "text": "ロックでしょう？", "characterImages":[{"character":"E", "imageId": 9}] },
+        { "speaker": "水無瀬紫苑", "text": "昔、私のバイクのタンクに貼ってあったステッカーと同じ柄よ。", "characterImages":[{"character":"E", "imageId": 9}] },
+        { "speaker": "", "text": "黄色い卵の上に、真っ赤なケチャップで描かれた歪なドクロ。" },
+        { "speaker": "", "text": "それは、彼女が殻を破り、月下志穂としての自分を少しだけ取り戻した証に見えた。" },
+        { "speaker": "player", "text": "いただきます。" },
+        { "speaker": "", "text": "スプーンを入れると、湯気が立ち上る。一口食べると、濃いケチャップの味が口いっぱいに広がった。" },
+        { "speaker": "player", "text": "……うまい。" },
+        { "speaker": "水無瀬紫苑", "text": "……うん。うまい。", "characterImages":[{"character":"E", "imageId": 1}] },
+        { "speaker": "水無瀬紫苑", "text": "変ね。ただのオムライスなのに。", "characterImages":[{"character":"E", "imageId": 3}] },
+        { "speaker": "水無瀬紫苑", "text": "今まで食べたどんな高級料理よりも……味がするわ。", "characterImages":[{"character":"E", "imageId": 9}] },
+        { "speaker": "", "text": "彼女はスプーンを止めずに、大きな一口を頬張っている。" },
+        { "speaker": "水無瀬紫苑", "text": "美味しい……美味しいわ、{player}君。", "characterImages":[{"character":"E", "imageId": 9}] },
+        { "speaker": "水無瀬紫苑", "text": "私……生きてて、よかった……。", "characterImages":[{"character":"E", "imageId": 9}] }
+      ],
+      "choices": [
+        { "text": "俺も、志穂さんと食べられて幸せです。", "next": "living_reply1" },
+        { "text": "これからもっと、美味しいもの食べに行きましょう。", "next": "living_reply2" }
+      ]
+    },
+    {
+      "tag": "living_reply1",
+      "lines": [
+        { "speaker": "player", "text": "俺も、志穂さんと食べられて幸せです。", "nextTag": "living_reply" }
+      ]
+    },
+    {
+      "tag": "living_reply2",
+      "lines": [
+        { "speaker": "player", "text": "これからもっと、美味しいもの食べに行きましょう。", "nextTag": "living_reply" }
+      ]
+    },
+    {
+      "tag": "living_reply",
+      "lines": [
+        { "speaker": "水無瀬紫苑", "text": "{player}君。", "characterImages":[{"character":"E", "imageId": 1}] },
+        { "speaker": "水無瀬紫苑", "text": "私、もう決めたの。", "characterImages":[{"character":"E", "imageId": 7}] },
+        { "speaker": "水無瀬紫苑", "text": "過去からも、あの人からも、もう逃げない。", "characterImages":[{"character":"E", "imageId": 1}] },
+        { "speaker": "水無瀬紫苑", "text": "……ううん、違うわね。", "characterImages":[{"character":"E", "imageId": 5}] },
+        { "speaker": "水無瀬紫苑", "text": "あなたという居場所から、逃げないことにしたの。", "characterImages":[{"character":"E", "imageId": 1}] },
+        { "speaker": "", "text": "彼女の瞳には、昨夜のような怯えはもうなかった。" },
+        { "speaker": "", "text": "代わりに宿っているのは、一度決めたら梃子でも動かないような、強くて、重い、情熱の光。" },
+        { "speaker": "水無瀬紫苑", "text": "あなたが私を見つけてくれた。", "characterImages":[{"character":"E", "imageId": 1}] },
+        { "speaker": "水無瀬紫苑", "text": "あなたが私の殻を割ってくれた。", "characterImages":[{"character":"E", "imageId": 3}] },
+        { "speaker": "水無瀬紫苑", "text": "責任、取ってくれるわよね？", "characterImages":[{"character":"E", "imageId": 9}] },
+        { "speaker": "player", "text": "……はい。" },
+        { "speaker": "水無瀬紫苑", "text": "ふふ。いい返事。", "characterImages":[{"character":"E", "imageId": 3}] },
+        { "speaker": "", "text": "水無瀬さんは身を乗り出し、ケチャップの味がするキスをした。" },
+        { "speaker": "水無瀬紫苑", "text": "もう、離さないわ。", "characterImages":[{"character":"E", "imageId": 9}] },
+        { "speaker": "水無瀬紫苑", "text": "たとえ追手が来ても、バイクで二人乗りして逃げましょう。", "characterImages":[{"character":"E", "imageId": 9}] },
+        { "speaker": "水無瀬紫苑", "text": "だから……覚悟してね？ 私のパートナーさん。", "characterImages":[{"character":"E", "imageId": 3}] },
+        { "speaker": "", "text": "その笑顔は、最高に美しく、そして少しだけ危険な香りがした。" },
+        { "speaker": "", "text": "窓の外で、遠くサイレンの音が響いた気がしたが、俺たちはどちらも、それに耳を貸そうとはしなかった。" }
+      ]
+    }
+  ]
+}

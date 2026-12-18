@@ -1,0 +1,50 @@
+﻿{
+  "nextNodeIdOnEnd": null,
+  "sections": [
+    {
+      "tag": "start",
+      "backGroundId": "1",
+      "lines": [
+        { "speaker": "A", "text": "<link=\"おはよう\"><color=#2A6EFF>おはよう！</color></link>今日の予定は？{player}　\nないよね？<link=\"起きてる？\"><color=#2A6EFF>起きてる？</color></link>\n 朝早くて大変だね\n <link=\"カフェ\"><color=#2A6EFF>カフェ</color></link>行こうよ、絶対に",
+          "characterImageId": "1", "se": {"seId": 0, "volume": 1},"calendarEventData": {"day": 2, "time":"18:00","eventName": "TestEvent0", "type": 0}},
+        {
+          "gate": true,
+          "requirements": [
+            { "type": "Memo.Contains", "value": "おはよう" },
+            { "type": "Memo.Contains", "value": "起きてる？" },
+            { "type": "Memo.Contains", "value": "カフェ" }
+          ],
+          "blockMessage": "重要単語をメモに登録してから進んでください。"
+        },
+        { "speaker": "player", "text": "まだ未定かな。",  "calendarEventData": {"day": 2, "time":"19:00","eventName": "TestEvent1", "type": 1}},
+        { "speaker": "A", "text": "", "se": {"seId": 0, "volume": 1}},
+        { "speaker": "A", "text": "じゃあ15時ごろ会える？", "characterImageId": "1","calendarEventData": {"day": 2, "time":"20:00","eventName": "TestEvent2", "type":5}}
+      ],
+      "choices": [
+        { "text": "OK、いける", "next": "confirm",
+          "nextNodeIdOnEnd": "A.Day1.Chat02" },
+        { "text": "今日は無理かも", "next": "END",
+          "nextNodeIdOnEnd": null }
+      ],
+      "choiceTimerSec": 7.5,
+      "timeoutTag": "timeover",
+      "choiceTimerFor": "A"
+    },
+    {
+      "tag": "confirm",
+//------ 私の担当範囲 BEGIN ------
+      "setTime": "15:15",
+//------ 私の担当範囲 END ------
+      "lines": [
+        { "speaker": "player", "text": "じゃあ15時にカフェ前で。", "upDataMemo": {"key": "カフェ", "word": "\nカフェのメモを更新しました"}},
+        { "speaker": "A", "text": "了解、また後で！" }
+      ]
+    },
+    {
+      "tag": "timeover",
+      "lines": [
+        { "speaker": "A", "text": "返事しろ！！！！" }
+      ]
+    }
+  ]
+}

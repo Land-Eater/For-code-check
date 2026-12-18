@@ -1,0 +1,212 @@
+﻿{
+  "nextNodeIdOnEnd": null,
+  "sections": [
+    {
+      "tag": "start",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "lines": [
+        {"speaker": "addrine", "text": "A"},
+        { "speaker": "system", "text": "さとうましろから\n新着メッセージが1件あります。" },
+        { "speaker": "A", "text": "やっほー、{player}。生きてるー？<link=\"おはよう\"><color=#2A6EFF>おはよう！</color></link>" },
+        { "speaker": "A", "text": "課題とかで忙しいかなって思ったけど、連絡しちゃった。元気にしてる？" }
+      ],
+      "choices": [
+        { "text": "真白か！久しぶり。生きてるよ。", "next": "greet", "nextNodeIdOnEnd": null },
+        { "text": "どなた？", "next": "who_are_you", "nextNodeIdOnEnd": null }
+      ]
+    },
+    {
+      "tag": "who_are_you",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "lines": [
+        { "speaker": "player", "text": "どなた？" },
+        { "speaker": "A", "text": "は！？ひどっ！秒でブロックするところだった！😠" ,"isAdvanceDay": true},
+        { "speaker": "A", "text": "……まあ、{player}だしなー。そういう冗談言うと思った。" },
+        { "speaker": "A", "text": "大学のほうはもう慣れた？講義とか、面白いのある？" }
+      ],
+      "choices": [
+        { "text": "面白い講義は結構あるよ。", "next": "course_ok", "nextNodeIdOnEnd": null },
+        { "text": "正直、どれも眠くなる……。", "next": "course_sleepy", "nextNodeIdOnEnd": null },
+        { "text": "それより、そっちはどう？", "next": "turn_to_her", "nextNodeIdOnEnd": null }
+      ]
+    },
+    {
+      "tag": "greet",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "lines": [
+        { "speaker": "player", "text": "真白か！久しぶり。おかげさまで生きてるよ。" },
+        { "speaker": "A", "text": "よかった！生存確認完了！😊" },
+        { "speaker": "A", "text": "大学始まってからあんまり話せてなかったからさ、ちょっと気になって。" },
+        { "speaker": "player", "text": "まあまあかな。課題に追われてる。" },
+        { "speaker": "A", "text": "あー、やっぱり？おつかれさま。無理してない？ちゃんと寝なよー？" },
+        { "speaker": "A", "text": "大学のほうはもう慣れた？講義とか、面白いのある？" }
+      ],
+      "choices": [
+        { "text": "面白い講義は結構あるよ。", "next": "course_ok", "nextNodeIdOnEnd": null },
+        { "text": "正直、どれも眠くなる……。", "next": "course_sleepy", "nextNodeIdOnEnd": null },
+        { "text": "それより、そっちはどう？", "next": "turn_to_her", "nextNodeIdOnEnd": null }
+      ]
+    },
+    {
+      "tag": "course_ok",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "lines": [
+        { "speaker": "player", "text": "面白い講義は結構あるよ。" },
+        { "speaker": "A", "text": "へぇ、いいじゃん！今度どんなのか聞かせてよ。" }
+      ],
+      "choices": [
+        { "text": "OK", "next": "memo_intro", "nextNodeIdOnEnd": null }
+      ]
+    },
+    {
+      "tag": "course_sleepy",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "lines": [
+        { "speaker": "player", "text": "正直、どれも眠くなる……。" },
+        { "speaker": "A", "text": "{player}らしいね。ちゃんと単位は取るんだよー？" }
+      ],
+      "choices": [
+        { "text": "はいはい。", "next": "memo_intro", "nextNodeIdOnEnd": null }
+      ]
+    },
+    {
+      "tag": "turn_to_her",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "lines": [
+        { "speaker": "player", "text": "それより、そっちはどうなんだ？" },
+        { "speaker": "A", "text": "私はまあまあかな。でも、{player}の話が聞きたいな。"},
+        { "speaker": "A", "text": "そういえば、駅前にあったカフェ覚えてる？『喫茶 スイートピー』。" }
+      ],
+      "choices": [
+        { "text": "覚えてるよ。", "next": "memo_intro", "nextNodeIdOnEnd": null }
+      ]
+    },
+    {
+      "tag": "memo_intro",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "lines": [
+        { "speaker": "A", "text": "『喫茶 スイートピー』、最近リニューアルしたらしい！今度メモしといてね。" },
+        { "speaker": "A", "text": "メモしておけば、あとで見返せるし。" }
+      ],
+      "choices": [
+        { "text": "頼りにしてる。", "next": "ask_meeting", "nextNodeIdOnEnd": null },
+        { "text": "そんなに忘れっぽいかな？", "next": "ask_meeting", "nextNodeIdOnEnd": null }
+      ]
+    },
+    {
+      "tag": "ask_meeting",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "lines": [
+        { "speaker": "A", "text": "じゃあさ、近いうち行かない？気分転換にさ。" }
+      ],
+      "choices": [
+        { "text": "いいね、行きたい！", "next": "after_calendar", "nextNodeIdOnEnd": null },
+        { "text": "いつなら空いてる？", "next": "after_calendar", "nextNodeIdOnEnd": null }
+      ]
+    },
+    {
+      "tag": "after_calendar",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "lines": [
+        { "speaker": "A", "text": "うん、ちゃんと予定押さえといてね。ありがとう！" },
+        { "speaker": "A", "text": "明日、楽しみになってきた！" }
+      ],
+      "choices": [
+        { "text": "OK", "next": "talk_movie", "nextNodeIdOnEnd": null }
+      ]
+    },
+    {
+      "tag": "talk_movie",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "lines": [
+        { "speaker": "A", "text": "そうだ、最近タイムリープものの映画多くない？" },
+        { "speaker": "A", "text": "もし{player}が過去に戻れるとしたら、いつに戻りたい？" }
+      ],
+      "choices": [
+        { "text": "高校時代。もっと勉強しておけば。", "next": "book_talk", "nextNodeIdOnEnd": null },
+        { "text": "小学生の頃。毎日が冒険だった。", "next": "book_talk", "nextNodeIdOnEnd": null },
+        { "text": "戻りたいとは思わない。", "next": "book_talk", "nextNodeIdOnEnd": null }
+      ]
+    },
+    {
+      "tag": "book_talk",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "lines": [
+        { "speaker": "A", "text": "そういえば原作小説もあるんだよね。活字はいいよ。" },
+        { "speaker": "A", "text": "{player}は最近、本読んでる？" }
+      ],
+      "choices": [
+        { "text": "ミステリーかな。", "next": "memo_bookstore", "nextNodeIdOnEnd": null },
+        { "text": "SFかファンタジー。", "next": "memo_bookstore", "nextNodeIdOnEnd": null },
+        { "text": "全然読んでない。", "next": "memo_bookstore", "nextNodeIdOnEnd": null }
+      ]
+    },
+    {
+      "tag": "memo_bookstore",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "lines": [
+        { "speaker": "A", "text": "駅の裏通りに『言の葉の森』って古書店ができたらしいよ。雰囲気がいいんだって。" },
+        { "speaker": "A", "text": "きっと気に入ると思う。私が保証する！" },
+        { "speaker": "A", "text": "……チャットも楽しいけど、やっぱり直接会いたいな。" }
+      ],
+      "choices": [
+        { "text": "俺もだよ。", "next": "fatigue_check", "nextNodeIdOnEnd": null },
+        { "text": "そうか。", "next": "fatigue_check", "nextNodeIdOnEnd": null }
+      ]
+    },
+    {
+      "tag": "fatigue_check",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "lines": [
+        { "speaker": "A", "text": "ところで課題のほうは大丈夫？" },
+        { "speaker": "A", "text": "{player}のことだから、締め切りギリギリまでやらないで焦ってたりしない？" },
+        { "speaker": "A", "text": "あれ？返信ちょっと遅いね。もしかして疲れてる？" }
+      ],
+      "choices": [
+        { "text": "そうかも。", "next": "break_ok", "nextNodeIdOnEnd": null },
+        { "text": "いや、別に。", "next": "break_ok", "nextNodeIdOnEnd": null }
+      ],
+      "choiceTimerSec": 60,
+      "timeoutTag": "break_suggest",
+      "choiceTimerFor": "A"
+    },
+    {
+      "tag": "break_suggest",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "lines": [
+        { "speaker": "A", "text": "そりゃそうか。今日はこのへんにしておこうか。無理は禁物だよ。" },
+        { "speaker": "system", "text": "長時間の活動は体力を消耗します。体力ゲージに注意し、休息を。" }
+      ],
+      "choices": [
+        { "text": "また連絡する", "next": "END", "nextNodeIdOnEnd": null }
+      ]
+    },
+    {
+      "tag": "break_ok",
+      "uiStyle": "rine",
+      "heroineId": "A",
+      "lines": [
+        { "speaker": "player", "text": "そうかも。" },
+        { "speaker": "A", "text": "だよね。今日は無理せず休もう！" },
+        { "speaker": "A", "text": "明日のスイートピー、楽しみにしてるね！" }
+      ],
+      "choices": [
+        { "text": "OK", "next": "END", "nextNodeIdOnEnd": null }
+      ]
+    }
+  ]
+}
