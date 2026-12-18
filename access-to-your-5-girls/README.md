@@ -1,4 +1,4 @@
-# Minge2025Summer_Team4 — Land-Eater 担当コード
+# Access to your 5 girls — Land-Eater 担当コード
 
 会話・チャットと日程管理を中心としたUnityゲームで担当した機能を、機能名から読める形にまとめました。コードと各機能のREADMEを同じフォルダに置いています。
 

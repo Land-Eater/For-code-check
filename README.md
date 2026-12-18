@@ -8,11 +8,11 @@ gitの履歴から、私の担当した範囲のみをAIに抜き取らせてい
 
 ## 作品一覧
 
-| 作品フォルダ | 概要 | 主な担当内容 |
+| 作品名 | 概要 | 主な担当内容 |
 | --- | --- | --- |
-| [5girls_written](5girls_written/README.md) | 会話・チャットと日程管理を中心としたUnityゲーム | 時間管理、カレンダー、時刻に応じたイベント発火、ウィンドウ処理など |
-| [choko_written](choko_written/README.md) | Unity製アクションゲーム | 敵の行動制御、プレイヤーの文字演出、ボスの接触判定、タイトル・設定UIなど |
-| [precusor_written](precusor_written/README.md) | Unity製2Dアクションゲーム | プレイヤー操作、物体のコピー・ペースト、スイッチとシャッター、被ダメージ処理など |
+| [Access to your 5 girls](access-to-your-5-girls/README.md) | 会話・チャットと日程管理を中心としたUnityゲーム | 時間管理、カレンダー、時刻に応じたイベント発火、ウィンドウ処理など |
+| [ちょこ旅](choko-tabi/README.md) | Unity製アクションゲーム | 敵の行動制御、プレイヤーの文字演出、ボスの接触判定、タイトル・設定UIなど |
+| [Precursor](precursor/README.md) | Unity製2Dアクションゲーム | プレイヤー操作、物体のコピー・ペースト、スイッチとシャッター、被ダメージ処理など |
 
 各作品のREADMEから、機能別の説明・コード・担当機能の一覧・元ファイルと担当行の対応表（`index.csv`）を確認できます。
 
